@@ -1,0 +1,7 @@
+name = "epg-guide"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[[r2_buckets]]
+binding = "EPG"
+bucket_name = "epg-guide"

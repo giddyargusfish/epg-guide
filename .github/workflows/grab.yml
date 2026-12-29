@@ -1,0 +1,101 @@
+name: grab
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 21 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: grab
+  cancel-in-progress: false
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    outputs:
+      a: ${{ steps.list.outputs.a }}
+      b: ${{ steps.list.outputs.b }}
+    steps:
+      - id: list
+        run: |
+          git clone -q --depth 1 https://github.com/iptv-org/epg.git upstream
+          ls upstream/sites | python3 -c "
+          import sys,json,os
+          s=[l.strip() for l in sys.stdin if l.strip()]
+          h=(len(s)+1)//2
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('a='+json.dumps(s[:h])+'\n')
+              f.write('b='+json.dumps(s[h:])+'\n')
+          "
+
+  grab-a:
+    needs: setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        site: ${{ fromJson(needs.setup.outputs.a) }}
+    steps:
+      - name: grab
+        run: |
+          git clone -q --depth 1 https://github.com/iptv-org/epg.git upstream
+          cd upstream
+          npm install --no-audit --no-fund > /dev/null
+          timeout 310m npm run grab --- --sites=${{ matrix.site }} --days=2 --maxConnections=5 --timeout=15000 --output=../out/${{ matrix.site }}.xml || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guide-${{ matrix.site }}
+          path: out/*.xml
+          if-no-files-found: ignore
+          retention-days: 2
+
+  grab-b:
+    needs: setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        site: ${{ fromJson(needs.setup.outputs.b) }}
+    steps:
+      - name: grab
+        run: |
+          git clone -q --depth 1 https://github.com/iptv-org/epg.git upstream
+          cd upstream
+          npm install --no-audit --no-fund > /dev/null
+          timeout 310m npm run grab --- --sites=${{ matrix.site }} --days=2 --maxConnections=5 --timeout=15000 --output=../out/${{ matrix.site }}.xml || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guide-${{ matrix.site }}
+          path: out/*.xml
+          if-no-files-found: ignore
+          retention-days: 2
+
+  publish:
+    needs: [grab-a, grab-b]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: guide-*
+          path: parts
+          merge-multiple: true
+      - name: merge
+        run: |
+          python3 scripts/merge.py parts guide.xml
+          gzip -9 -k guide.xml
+          ls -la guide.xml guide.xml.gz
+      - name: publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view latest >/dev/null 2>&1 || gh release create latest --title "Latest guide" --notes "Refreshed daily from iptv-org/epg."
+          gh release upload latest guide.xml.gz --clobber
+          if [ $(stat -c%s guide.xml) -lt 2000000000 ]; then gh release upload latest guide.xml --clobber; fi
+          gh release edit latest --notes "Refreshed $(date -u '+%Y-%m-%d %H:%M UTC') from iptv-org/epg. $(grep -c '<channel ' guide.xml) channels."
