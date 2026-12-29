@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="allente.no" lang="no" xmltv_id="AlJazeeraEnglish.allente" site_id="50028">Al Jazeera English</channel>
+  <channel site="allente.no" lang="no" xmltv_id="HISTORY.allente" site_id="50007">HISTORY</channel>
+  <channel site="allente.no" lang="no" xmltv_id="HISTORY2.allente" site_id="50008">HISTORY 2</channel>
+  <channel site="allente.no" lang="no" xmltv_id="HorseCountry.allente" site_id="20059">Horse &amp; Country</channel>
+  <channel site="allente.no" lang="no" xmltv_id="Kanal10NorgeHD.allente" site_id="50037">Kanal 10 Norge HD</channel>
+  <channel site="allente.no" lang="no" xmltv_id="NRK1Innlandet.allente" site_id="10062">NRK1 Innlandet</channel>
+  <channel site="allente.no" lang="no" xmltv_id="NRK1Midtnytt.allente" site_id="10055">NRK1 Midtnytt</channel>
+  <channel site="allente.no" lang="no" xmltv_id="NRK1MreogRomsdal.allente" site_id="10056">NRK1 Møre og Romsdal</channel>
+  <channel site="allente.no" lang="no" xmltv_id="NRK1Nordland.allente" site_id="10054">NRK1 Nordland</channel>
+  <channel site="allente.no" lang="no" xmltv_id="NRK1Nordnytt.allente" site_id="10039">NRK1 Nordnytt</channel>
+  <channel site="allente.no" lang="no" xmltv_id="NRK1Rogaland.allente" site_id="10058">NRK1 Rogaland</channel>
+  <channel site="allente.no" lang="no" xmltv_id="NRK1Srlandet.allente" site_id="10059">NRK1 Sørlandet</channel>
+  <channel site="allente.no" lang="no" xmltv_id="NRK1VestfoldogTelemark.allente" site_id="10060">NRK1 Vestfold og Telemark</channel>
+  <channel site="allente.no" lang="no" xmltv_id="NRK1Vestlandsrevyen.allente" site_id="10057">NRK1 Vestlandsrevyen</channel>
+  <channel site="allente.no" lang="no" xmltv_id="SFkanalen.allente" site_id="50030">SF-kanalen</channel>
+  </channels>

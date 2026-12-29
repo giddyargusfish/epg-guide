@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="magticom.ge" lang="ka" xmltv_id="ImediTV.ge@SD" site_id="4">იმედი</channel>
+  <channel site="magticom.ge" lang="en" xmltv_id="MTV.ru@SD" site_id="99">MTV Live HD</channel>
+  <channel site="magticom.ge" lang="ka" xmltv_id="Maestro.ge@SD" site_id="141">მაესტრო</channel>
+  <channel site="magticom.ge" lang="ka" xmltv_id="MtavariArkhi.ge@SD" site_id="61000">მთავარი არხი</channel>
+  <channel site="magticom.ge" lang="ru" xmltv_id="NickJr.ru@SD" site_id="171">Nick Jr.</channel>
+  <channel site="magticom.ge" lang="ka" xmltv_id="ObieqtiviTV.ge@SD" site_id="85">ობიექტივი</channel>
+  <channel site="magticom.ge" lang="ka" xmltv_id="PalitraNews.ge@SD" site_id="87">Palitra News</channel>
+  <channel site="magticom.ge" lang="ru" xmltv_id="ParamountComedy.ru@SD" site_id="173">Comedy Central</channel>
+  <channel site="magticom.ge" lang="ka" xmltv_id="Rustavi2.ge@SD" site_id="1">რუსთავი 2</channel>
+  </channels>

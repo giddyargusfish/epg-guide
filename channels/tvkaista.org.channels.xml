@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tvkaista.org" lang="fi" xmltv_id="CMoreMax.tvkaista" site_id="c-more-max">C More Max</channel>
+  <channel site="tvkaista.org" lang="fi" xmltv_id="CMoreSport1.tvkaista" site_id="c-more-sport-1">C More Sport 1</channel>
+  <channel site="tvkaista.org" lang="fi" xmltv_id="CMoreSport2.tvkaista" site_id="c-more-sport-2">C More Sport 2</channel>
+  </channels>

@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="canalplus.com" lang="fr" xmltv_id="2STV.sn@SD" site_id="sn#180122">2STV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="6ter.fr@SD" site_id="#521">6TER</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AB1.fr@SD" site_id="#611">AB1</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BET.fr@SD" site_id="#628">BET</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BFMBusiness.fr@SD" site_id="#645">BFM BUSINESS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BFMTV.fr@SD" site_id="#633">BFM TV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CNews.fr@SD" site_id="#480">CNEWS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CStar.fr@SD" site_id="#513">CSTAR</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CanalPlus.fr@SD" site_id="#301">CANAL+</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CanalPlusPremierLeague.fr@SD" site_id="#815">CANAL+PREMIER LEAGUE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CanalPlusSeries.fr@SD" site_id="#481">CANAL+SERIES</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CanalPlusSport.fr@SD" site_id="#177">CANAL+SPORT</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ChassePeche.fr@SD" site_id="#681">CHASSE ET PECHE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CinePlusClassic.fr@SD" site_id="#531">CINE+ CLASSIC</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CinePlusEmotion.fr@SD" site_id="#396">CINE+ EMOTION</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ComediePlus.fr@SD" site_id="#534">COMEDIE+</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="Equidia.fr@SD" site_id="#540">EQUIDIA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="Eurosport1.fr@France" site_id="#101">EUROSPORT 1</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="Eurosport2.fr@France" site_id="#436">EUROSPORT 2</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="GameOne.fr@SD" site_id="#592">GAME ONE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="InfosportPlus.fr@SD" site_id="#551">INFOSPORT+</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="JOne.fr@SD" site_id="#484">J-ONE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="LCP.fr@SD" site_id="#554">LCP</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="LEquipe.fr@SD" site_id="#451">L'EQUIPE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="LaChaineMeteo.fr@SD" site_id="#552">LA CHAINE METEO</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="M6.fr@HD" site_id="#313">M6</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="M6Music.fr@SD" site_id="#352">M6 MUSIC</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="MCM.fr@SD" site_id="#556">MCM</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="MTV.fr@SD" site_id="#470">MTV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="Mezzo.fr@SD" site_id="#560">MEZZO</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="MezzoLive.fr@SD" site_id="#268">MEZZO LIVE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="NRJHits.fr@SD" site_id="#569">NRJ HITS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="Nickelodeon.fr@SD" site_id="#591">NICKELODEON</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="NickelodeonJunior.fr@SD" site_id="#593">NICKELODEON JUNIOR</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="NickelodeonTeen.fr@SD" site_id="#518">NICKTOONS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="NovelasTV.fr@SD" site_id="#693">NOVELAS TV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="OlympiaTV.fr@SD" site_id="#813">OLYMPIA TV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ParamountChannel.fr@SD" site_id="#487">PARAMOUNT NETWORK</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ParisPremiere.fr@SD" site_id="#294">PARIS PREMIERE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="PiwiPlus.fr@SD" site_id="#576">PIWI+</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="PlanetePlus.fr@SD" site_id="#270">PLANETE+</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="PlanetePlusAventure.fr@SD" site_id="#588">PLANETE+AVENTURE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="PlanetePlusCrime.fr@SD" site_id="#587">PLANETE+CRIME</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="PolarPlus.fr@SD" site_id="#692">POLAR+</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="RMCDecouverte.fr@SD" site_id="#595">RMC DECOUVERTE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="RMCSport1.fr@SD" site_id="#732">RMC SPORT 1</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="RMCSport2.fr@SD" site_id="#733">RMC SPORT 2</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="RMCStory.fr@SD" site_id="#571">RMC STORY</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="SRF1.ch@SD" site_id="#778">SRF 1</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="Seasons.fr@SD" site_id="#577">SEASONS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="SerieClub.fr@SD" site_id="#356">SERIE CLUB</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="TF1SeriesFilms.fr@SD" site_id="#526">TF1 SERIES FILMS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="TFX.fr@SD" site_id="#570">TFX</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="TeletoonPlus.fr@SD" site_id="#581">TELETOON+</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="Teva.fr@SD" site_id="#292">TEVA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ToutelHistoire.fr@SD" site_id="#620">TOUTE L'HISTOIRE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ACTION.canalplus" site_id="yt#160004">ACTION</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AFRICABLE.canalplus" site_id="tg#180166">AFRICABLE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AFRICAMAGICEPIC.canalplus" site_id="tg#180783">AFRICA MAGIC EPIC</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AFRICAMAGICHAUSA.canalplus" site_id="tg#180360">AFRICA MAGIC HAUSA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AFRICAMAGICSHOWCASE.canalplus" site_id="tg#180788">AFRICA MAGIC SHOWCASE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AFRICAMAGICYORUBA.canalplus" site_id="tg#180361">AFRICA MAGIC YORUBA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AFRICATV1.canalplus" site_id="et#131013">AFRICA TV 1</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AIVOIRE.canalplus" site_id="#846">A+ IVOIRE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ALGERIE3.canalplus" site_id="#507">ALGERIE 3</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ALJAZEERA.canalplus" site_id="tg#180277">AL JAZEERA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ANTENNEA.canalplus" site_id="tg#180322">ANTENNE A</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ASONGATV.canalplus" site_id="tg#180378">ASONGA TV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AXNBLACK.canalplus" site_id="pl#20276">AXN BLACK</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AXNSPINHD.canalplus" site_id="pl#20836">AXN SPIN HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="AXNWHITE.canalplus" site_id="pl#20275">AXN WHITE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BANTAMBATV.canalplus" site_id="tg#180569">BANTAMBA TV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BBCBRITHD.canalplus" site_id="pl#20571">BBC BRIT HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BBCEARTH.canalplus" site_id="pl#20786">BBC EARTH</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BBCNEWS.canalplus" site_id="yt#160008">BBC NEWS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTS1.canalplus" site_id="pf#200024">BEIN SPORTS 1</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTS2.canalplus" site_id="wf#170243">BEIN SPORTS 2</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTS3.canalplus" site_id="wf#170347">BEIN SPORTS 3</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTSMAX10.canalplus" site_id="yt#160082">BEIN SPORTS MAX 10</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTSMAX4.canalplus" site_id="yt#160558">BEIN SPORTS MAX 4</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTSMAX5.canalplus" site_id="yt#160559">BEIN SPORTS MAX 5</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTSMAX6.canalplus" site_id="yt#160071">BEIN SPORTS MAX 6</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTSMAX7.canalplus" site_id="yt#160074">BEIN SPORTS MAX 7</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTSMAX8.canalplus" site_id="yt#160076">BEIN SPORTS MAX 8</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BEINSPORTSMAX9.canalplus" site_id="yt#160081">BEIN SPORTS MAX 9</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BLOOMBERG.canalplus" site_id="pl#22001">BLOOMBERG</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BOOMERANG.canalplus" site_id="yt#160530">BOOMERANG</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BukeddeTV.canalplus" site_id="tg#180037">Bukedde TV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANAL2MOVIES.canalplus" site_id="tg#180671">CANAL 2 MOVIES</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANAL3BENIN.canalplus" site_id="tg#180546">CANAL 3 BENIN</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANAL9.canalplus" site_id="#768">CANAL 9</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALCINEMACENTRE.canalplus" site_id="tg#180125">CANAL+ CINEMA CENTRE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALCINEMAOUEST.canalplus" site_id="tg#180016">CANAL+ CINEMA OUEST</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALEXTRA1HD.canalplus" site_id="pl#22308">CANAL+ EXTRA 1 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALEXTRA2HD.canalplus" site_id="pl#22302">CANAL+ EXTRA 2 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALEXTRA3HD.canalplus" site_id="pl#22303">CANAL+ EXTRA 3 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALEXTRA4HD.canalplus" site_id="pl#22304">CANAL+ EXTRA 4 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALEXTRA5HD.canalplus" site_id="pl#22305">CANAL+ EXTRA 5 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALEXTRA6HD.canalplus" site_id="pl#22306">CANAL+ EXTRA 6 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALEXTRA7HD.canalplus" site_id="pl#22307">CANAL+ EXTRA 7 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALFAMILY.canalplus" site_id="yt#160083">CANAL+ FAMILY</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALFAMILYCENTRE.canalplus" site_id="tg#180144">CANAL+ FAMILY CENTRE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALFAMILYOUEST.canalplus" site_id="tg#180403">CANAL+ FAMILY OUEST</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALNOW.canalplus" site_id="pl#20683">CANAL+ NOW</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALSONY.canalplus" site_id="mq#150422">CANAL SONY</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CANALSPORT1.canalplus" site_id="tg#180625">CANAL+ SPORT 1</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CBEEBIES.canalplus" site_id="pl#20570">CBEEBIES</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CBSREALITY.canalplus" site_id="et#130989">CBS REALITY</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="CGTNFRANCAIS.canalplus" site_id="yt#160309">CGTN-FRANCAIS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="COMEDYCENTRAL.canalplus" site_id="pf#200132">COMEDY CENTRAL</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="DISNEYJUNIOR.canalplus" site_id="pl#20810">DISNEY JUNIOR</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="DISNEYXD.canalplus" site_id="pl#20770">DISNEY XD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="EENTERTAINMENT.canalplus" site_id="yt#160036">E! ENTERTAINMENT</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ELEVENSPORTS2HD.canalplus" site_id="pl#20847">ELEVEN SPORTS 2 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ELEVENSPORTS3HD.canalplus" site_id="pl#21041">ELEVEN SPORTS 3 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ELEVENSPORTS4HD.canalplus" site_id="pl#21282">ELEVEN SPORTS 4 HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ENGLISHCLUB.canalplus" site_id="et#130242">ENGLISH CLUB</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="EPICDRAMA.canalplus" site_id="pl#21301">EPIC DRAMA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="EURONEWS.canalplus" site_id="tg#180040">EURONEWS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="EUROSPORT1.canalplus" site_id="wf#170041">EUROSPORT 1</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="EUROSPORT2.canalplus" site_id="yt#160042">EUROSPORT 2</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="EVASIONTV.canalplus" site_id="tg#180398">EVASION TV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="FIGHTBOX.canalplus" site_id="et#130861">FIGHT BOX</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="FILMBOX.canalplus" site_id="et#130983">FILMBOX</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="FILMBOXACTION.canalplus" site_id="pl#20839">FILMBOX ACTION</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="FILMBOXARTHOUSE.canalplus" site_id="pl#20961">FILMBOX ARTHOUSE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="FILMBOXEXTRA.canalplus" site_id="pl#20536">FILMBOX EXTRA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="FILMBOXFAMILY.canalplus" site_id="pl#20744">FILMBOX FAMILY</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="FILMBOXPREMIUMHD.canalplus" site_id="pl#20535">FILMBOX PREMIUM HD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="FRANCE24.canalplus" site_id="yt#160114">FRANCE 24</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="GABONCULTURE.canalplus" site_id="tg#180830">GABON CULTURE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="GULLIAFRICA.canalplus" site_id="tg#180367">GULLI AFRICA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="I24NEWS.canalplus" site_id="ch#362">I24 NEWS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="IVOIRETVMusic.canalplus" site_id="tg#180580">IVOIRE TV Music</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="JIMJAM.canalplus" site_id="et#130982">JIMJAM</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="KULTURATV.canalplus" site_id="yt#160091">KULTURA TV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="MELODY.canalplus" site_id="ch#580">MELODY</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="MEZZOLIVE.canalplus" site_id="yt#160998">MEZZO LIVE</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="MIRACLETV.canalplus" site_id="tg#180582">MIRACLE TV+</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="MNETMOVIES3.canalplus" site_id="yt#160052">MNET MOVIES 3</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="MOTORVISION.canalplus" site_id="et#130859">MOTORVISION</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="MTVHITS.canalplus" site_id="yt#160147">MTV HITS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="NHKWORLDJAPAN.canalplus" site_id="wf#170011">NHK WORLD-JAPAN</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="NICKELODEON.canalplus" site_id="yt#160224">NICKELODEON</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="NICKJR.canalplus" site_id="pl#20808">NICK JR.</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="NICKTOONS.canalplus" site_id="ch#518">NICKTOONS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="NRJHITS.canalplus" site_id="ch#569">NRJ HITS</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="PARAMOUNTNETWORK.canalplus" site_id="yt#160303">PARAMOUNT NETWORK</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="PRIMEMEDIA.canalplus" site_id="et#130106">PRIME MEDIA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="RWANDATV.canalplus" site_id="tg#180251">RWANDA TV</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="TELEAFRICA.canalplus" site_id="tg#180235">TELE AFRICA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="TELESAHEL.canalplus" site_id="tg#180274">TELE SAHEL</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="TRACEURBAN.canalplus" site_id="yt#160102">TRACE URBAN</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="TRAVELXP.canalplus" site_id="et#130870">TRAVEL XP</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="TVEINTERNACIONAL.canalplus" site_id="#71">TVE INTERNACIONAL</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="UNIVERSAL.canalplus" site_id="yt#160051">UNIVERSAL</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="UTSAVBHARAT.canalplus" site_id="yt#160943">UTSAV BHARAT</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="VISION4.canalplus" site_id="tg#180388">VISION 4</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ZEEMAGIC.canalplus" site_id="tg#180396">ZEE MAGIC</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="ZEEWORLD.canalplus" site_id="tg#180784">ZEE WORLD</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="W9.fr@SD" site_id="#296">W9</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="i24NEWSFrench.il@SD" site_id="#362">I24 NEWS</channel>
+  </channels>

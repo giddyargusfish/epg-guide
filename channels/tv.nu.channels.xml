@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv.nu" lang="en" xmltv_id="CuriosityChannel.us@SD" site_id="curiositystream">CuriosityStream</channel>
+  <channel site="tv.nu" lang="sv" xmltv_id="History.se@HD" site_id="history-hd">History HD</channel>
+  <channel site="tv.nu" lang="da" xmltv_id="Kanal5.dk@SD" site_id="kanal-5-danmark">Kanal 5 Danmark</channel>
+  <channel site="tv.nu" lang="no" xmltv_id="TV3.no@SD" site_id="tv3-norge">TV3 Norge</channel>
+  <channel site="tv.nu" lang="no" xmltv_id="TVNorge.no@HD" site_id="tv-norge-hd">TV Norge HD</channel>
+  <channel site="tv.nu" lang="da" xmltv_id="dk4.dk@HD" site_id="dk4-hd">DK4 HD</channel>
+  </channels>

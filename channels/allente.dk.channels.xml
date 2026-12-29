@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="allente.dk" lang="da" xmltv_id="TV2Bornholm.allente" site_id="30042">TV 2 / Bornholm</channel>
+  <channel site="allente.dk" lang="da" xmltv_id="TV2SPORTX.allente" site_id="30051">TV 2 SPORT X</channel>
+  <channel site="allente.dk" lang="da" xmltv_id="TV2stjylland.allente" site_id="30039">TV 2 / Østjylland</channel>
+  <channel site="allente.dk" lang="da" xmltv_id="TV3MAXHD.allente" site_id="30050">TV3 MAX HD</channel>
+  <channel site="allente.dk" lang="da" xmltv_id="TV3PulsHD.allente" site_id="30008">TV3 Puls HD</channel>
+  </channels>

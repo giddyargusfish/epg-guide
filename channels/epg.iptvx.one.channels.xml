@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="epg.iptvx.one" lang="ru" xmltv_id="13Ulica.pl@SD" site_id="13-strt">13th Street HD</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="2Plus2.ua@SD" site_id="2plus2">2+2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="2x2.ru@SD" site_id="2na2">2x2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="A2.ru@SD" site_id="amedia2">А2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="ATR.ua@SD" site_id="atr-ua">ATR</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="AjaraTV.ge@SD" site_id="ajara-tv">Ajara TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Ani.ru@SD" site_id="ani">Ani</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Armenia1.am@SD" site_id="h1-am">Armenia 1</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="AutoPlus.ru@SD" site_id="avto-plus">Авто Плюс</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="BenficaTV.pt@SD" site_id="benfica-tv">Benfica TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Bober.ru@SD" site_id="bobior">Бобер</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="BoksTV.ru@SD" site_id="box-tv">Бокс ТВ</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="CBCSport.az@HD" site_id="cbc-sport">CBC Sport</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="CBSReality.pl@SD" site_id="cbs-reality-pl">CBS Reality [PL]</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="CT1.cz@SD" site_id="ct1-cz">ČT1</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Carousel.ru@SD" site_id="karusel">Карусель</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Channel8International.ru@SD" site_id="8kanal-eu">8 канал International</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Cinema.ru@SD" site_id="cinema-ru">Cinema</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="ComedyCentral.pl@SD" site_id="comedy-central-pl">Comedy Central [PL]</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="DiemaSport3.bg@SD" site_id="diema-sport-3">Diema Sport 3</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="DigiSport1.ro@SD" site_id="digisport1">DIGI Sport 1</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="DigiSport2.ro@SD" site_id="digisport2">DIGI Sport 2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="DigiSport3.ro@SD" site_id="digisport3">DIGI Sport 3</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="DigiSport4.ro@SD" site_id="digisport4">DIGI Sport 4</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="DiscoveryScience.us@SD" site_id="discovery-science">Discovery Science</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Doctor.ru@SD" site_id="doktor">Доктор</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Domashniy.ru@SD" site_id="domashny">Домашний</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Eda.ru@SD" site_id="eda">Еда</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="EskaRockTV.pl@SD" site_id="eskatv-rock">Eska Rock TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="EskaTV.pl@SD" site_id="eskatv">Eska TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="EskaTVExtra.pl@SD" site_id="eskatv-extra">Eska TV Extra</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="HBO.pl@SD" site_id="hbo-hd">HBO HD</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="HBO2.pl@SD" site_id="hbo2-hd">HBO2 HD</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="IndiyskoyeKino.ru@SD" site_id="indiyskoe-kino">Индийское кино</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="JimJam.ro@SD" site_id="jimjam">JimJam</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="KVNTV.ru@SD" site_id="kvn-tv">КВН ТВ</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="KentronTV.am@SD" site_id="kentron-tv">Kentron TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="KidsTV.id@SD" site_id="kidstv">Kids TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="KinoHit.ru@SD" site_id="kinoxit">Кинохит</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Kinokomedija.ru@SD" site_id="kinokomedia">Кинокомедия</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Kinosemja.ru@SD" site_id="kinosemiya">Киносемья</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Kinoseriya.ru@SD" site_id="kinoseria">Киносерия</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Kinosvidanie.ru@SD" site_id="kinosvidanie">Киносвидание</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="KrikTV.ru@SD" site_id="krik-tv">Крик-ТВ</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Ktoestkto.ru@SD" site_id="kto-est-kto">Кто есть кто</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="KvartalTV.ua@SD" site_id="kvartal-tv">Квартал ТВ</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="MCMPop.fr@SD" site_id="mcm-pop">MCM Pop</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Mama.ru@SD" site_id="mama">Мама</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="MatchPlaneta.ru@SD" site_id="match-planeta">Матч! Планета</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="MatchStrana.ru@SD" site_id="match-nash-sport">Матч! Страна</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="MedeniyyetTV.az@SD" site_id="medeniyyet">Medeniyyet TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Mega.ua@SD" site_id="mega-ua">Мега</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="MiladyTelevision.ua@SD" site_id="milady-television">Milady Television</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="MirSeriala.ru@SD" site_id="mir-seriala">Мир сериала</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Mult.ru@SD" site_id="mult">Мульт</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Music.kg@SD" site_id="ktrk-muzyka">КТРК Музыка</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="MuzTV.ru@SD" site_id="muztv">Муз-ТВ</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="MuzykaPervogo.ru@SD" site_id="muzyka-pervogo">Музыка Первого</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NST.ru@SD" site_id="nst">НСТ</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NasheNovoeKino.ru@SD" site_id="nashe-novoe-kino">Наше новое кино</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NationalGeographic.ru@SD" site_id="national-geographic">National Geographic</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NationalGeographicWild.ru@SD" site_id="nat-geo-wild">Nat Geo Wild</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NikiKids.ua@SD" site_id="niki-kids">Niki Kids</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NovaSport1.cz@SD" site_id="nova-sport">Nova Sport</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NovaSport2.cz@SD" site_id="nova-sport2-cz">Nova Sport 2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Oruzhie.ru@SD" site_id="oruzhie">Оружие</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PlayTV.gr@SD" site_id="playtv">Play TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Polsat.pl@SD" site_id="polsat">Polsat</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Polsat2.pl@SD" site_id="polsat2">Polsat 2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatCafe.pl@SD" site_id="polsat-cafe">Polsat Cafe</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatDoku.pl@SD" site_id="polsat-doku">Polsat Doku</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatFilm.pl@SD" site_id="polsat-film">Polsat Film</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatGames.pl@SD" site_id="polsat-games">Polsat Games</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatNews.pl@SD" site_id="polsat-news">Polsat News</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatNews2.pl@SD" site_id="polsat-news-2">Polsat News 2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatPlay.pl@SD" site_id="polsat-play">Polsat Play</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatRodzina.pl@SD" site_id="polsat-rodzina">Polsat Rodzina</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatSeriale.pl@SD" site_id="polsat-seriale">Polsat Seriale</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatSport1.pl@SD" site_id="polsat-sport">Polsat Sport 1</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatSport2.pl@SD" site_id="polsat-sport-extra">Polsat Sport 2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatSport3.pl@SD" site_id="polsat-sport-news">Polsat Sport 3</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatSportFight.pl@SD" site_id="polsat-sport-fight">Polsat Sport Fight</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatSportPremium1.pl@SD" site_id="polsat-sport-pr1">Polsat Sport Premium 1</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatSportPremium2.pl@SD" site_id="polsat-sport-pr2">Polsat Sport Premium 2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatViasatExplore.pl@SD" site_id="polsat-viasat-explore">Polsat Viasat Explore</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatViasatHistory.pl@SD" site_id="polsat-viasat-history">Polsat Viasat History</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="PolsatViasatNature.pl@SD" site_id="polsat-viasat-nature">Polsat Viasat Nature</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="RUTV.ru@SD" site_id="ru-tv">RU.TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="RealMadridTV.es@SD" site_id="real-madrid-tv">Real Madrid TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="RodnoeKino.ru@SD" site_id="rodnoe-kino">Родное кино</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="RusskiyBestseller.ru@SD" site_id="russky-bestseller">Русский бестселлер</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="STS.ru@SD" site_id="sts">СТС</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="STSLove.ru@SD" site_id="sts-love">СТС Love</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Sarafan.ru@SD" site_id="sarafan">Сарафан</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Sonce.ua@SD" site_id="solnce">Солнце</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="SportKlub1.nl@Serbia" site_id="sportklub-1">Sport Klub 1 [HR]</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="SportKlub2.nl@Serbia" site_id="sportklub-2">Sport Klub 2 [HR]</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="SportKlub3.nl@Serbia" site_id="sportklub-3">Sport Klub 3</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="SportKlub4.nl@Serbia" site_id="sportklub-4">Sport Klub 4</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Start.ru@SD" site_id="start">Старт</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="StrashnoeHD.ru@SD" site_id="strashnoe-hd">Страшное HD</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="SuperPolsat.pl@SD" site_id="super-polsat">Super Polsat</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVP3Warszawa.pl@SD" site_id="tvp3-wars">TVP 3 Warszawa</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPABC.pl@SD" site_id="tvp-abc">TVP ABC</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPHD.pl@SD" site_id="tvp-hd">TVP HD</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPHistoria.pl@SD" site_id="tvp-historia">TVP Historia</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPKultura.pl@SD" site_id="tvp-kultura">TVP Kultura</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPRozrywka.pl@SD" site_id="tvp-rozrywka">TVP Rozrywka</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPSeriale.pl@SD" site_id="tvp-seriale">TVP Seriale</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPSport.pl@SD" site_id="tvp-sport">TVP Sport</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPuls.pl@SD" site_id="tv-puls">TV Puls</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="AHOMEOFHBO2.epg" site_id="amedia-premium">A HOME OF HBO 2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="ArmnewsAM.epg" site_id="armnews">Armnews [AM]</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="CineMan.epg" site_id="cineman">CineMan</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Ictimai.epg" site_id="ictimai-tv">Ictimai</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Kabel1Doku.epg" site_id="kabel-1-doku">Kabel 1 Doku</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="MTVRocks.epg" site_id="mtv-rocks">MTV Rocks</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NR1TrkTR.epg" site_id="nr1-turk-tr">NR1 Türk [TR]</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NationalTV.epg" site_id="national-tv">National TV</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="SetantaSportKZ.epg" site_id="setanta-plus-kz">Setanta Sport+ [KZ]</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="SportKlub1SI.epg" site_id="sportklub1-si">Sport Klub 1 [SI]</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="SportKlub2SI.epg" site_id="sportklub2-si">Sport Klub 2 [SI]</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="ViasatHockeyHD.epg" site_id="viasat-hockey-hd">Viasat Hockey HD</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="YesAction.epg" site_id="yes-action">Yes Action</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="YesComedy.epg" site_id="yes-comedy">Yes Comedy</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="YesDrama.epg" site_id="yes-drama">Yes Drama</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="YesSport1.epg" site_id="yes-sport-1">Yes Sport 1</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="YesSport2.epg" site_id="yes-sport-2">Yes Sport 2</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="YesSport3.epg" site_id="yes-sport-3">Yes Sport 3</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="YesSport4.epg" site_id="yes-sport-4">Yes Sport 4</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Usadba.ru@SD" site_id="usadba">Усадьба</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Vremya.ru@SD" site_id="vremia">Время</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="XSport.ua@SD" site_id="xsport-ua">Xsport</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="YesDocu.il@SD" site_id="yes-doku">Yes Docu</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="YesMoviesKids.il@SD" site_id="yes-movies-kids">yes Movies Kids</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="ZagorodnayaZhizn.ru@SD" site_id="zagorodnaya-zhizn">Загородная жизнь</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="ZhivayaPlaneta.ru@SD" site_id="zhivaya-planeta">Живая планета</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Zvezda.ru@SD" site_id="zvezda">Звезда</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="beINSports4.qa@MENA" site_id="bein-sport-4">beIN Sports 4</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="beINSports5.qa@MENA" site_id="bein-sport-5">beIN Sports 5</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="beINSports6.qa@MENA" site_id="bein-sport-6">beIN Sports 6</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="beINSports7.qa@MENA" site_id="bein-sport-7">beIN Sports 7</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="beINSportsAFC.qa@SD" site_id="bein-sports-afc">beIN Sports AFC</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="beINSportsNBA.qa@SD" site_id="bein-sports-nba">beIN Sports NBA</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="beINSportsNews.qa@SD" site_id="bein-sports-news">beIN Sports News</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="vijuPlusComedy.ru@SD" site_id="vip-comedy">viju+ Comedy</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="vijuPlusMegahit.ru@SD" site_id="vip-megahit">viju+ Megahit</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="vijuPlusPremiere.ru@SD" site_id="vip-premiere">viju+ Premiere</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="vijuPlusSerial.ru@SD" site_id="vip-serial">viju+ Serial</channel>
+  </channels>

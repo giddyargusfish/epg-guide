@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="dna.fi" lang="fi" xmltv_id="BBCNordic.dna" site_id="ch-820066">BBC Nordic</channel>
+  <channel site="dna.fi" lang="fi" xmltv_id="ClubMTV.dna" site_id="ch-820286">Club MTV</channel>
+  <channel site="dna.fi" lang="fi" xmltv_id="TV5MONDEEUROPE.dna" site_id="ch-820622">TV5MONDE EUROPE</channel>
+  <channel site="dna.fi" lang="fi" xmltv_id="ViasatExplore.dna" site_id="ch-816114">Viasat Explore</channel>
+  </channels>

@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv.blue.ch" lang="es" xmltv_id="24Horas.es@SD" site_id="71">Canal 24 Horas</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="360.tr@SD" site_id="394">360</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="3Plus.ch@SD" site_id="4">3+</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="4Plus.ch@SD" site_id="7">4+</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="5Plus.ch@SD" site_id="8">5+</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="6Plus.ch@SD" site_id="1469">6+</channel>
+  <channel site="tv.blue.ch" lang="sq" xmltv_id="ABCNews.al@SD" site_id="1880">ABC News</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="ATV.tr@SD" site_id="1718">ATV (TR)</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="AnimalPlanet.de@SD" site_id="20">Animal Planet D</channel>
+  <channel site="tv.blue.ch" lang="es" xmltv_id="Atreseries.es@SD" site_id="1954">Atreseries</channel>
+  <channel site="tv.blue.ch" lang="bs" xmltv_id="BNTV.ba@SD" site_id="48">BN TV Sat</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="Bergblick.de@SD" site_id="1409">Bergblick</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="Bild.de@SD" site_id="1865">Bild</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="BlueAction.ch@SD" site_id="591">blue Action</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="BluePrime.ch@SD" site_id="588">blue Prime</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="BlueSport1.ch@SD" site_id="483">blue Sport D 1</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="BlueSport2.ch@SD" site_id="494">blue Sport D 2</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="BlueStars.ch@SD" site_id="589">blue Stars</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="Boing.fr@SD" site_id="52">Cartoonito F</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="Boing.it@SD" site_id="51">Boing I</channel>
+  <channel site="tv.blue.ch" lang="es" xmltv_id="BomCine.es@SD" site_id="2058">BOM Cine</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="Boomerang.de@SD" site_id="54">Cartoonito D</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="C8.fr@SD" site_id="115">CSTAR F</channel>
+  <channel site="tv.blue.ch" lang="hr" xmltv_id="CMCTV.hr@SD" site_id="112">Croatian Music Channel</channel>
+  <channel site="tv.blue.ch" lang="cs" xmltv_id="CT24.cz@SD" site_id="1699">CT24</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="CanalPlusCinemas.fr@SD" site_id="58">CANAL+ Cinema(s)</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="CanalPlusDecale.fr@SD" site_id="61">CANAL+ Décalé</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="Cartoonito.it@SD" site_id="84">cartoonito I</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="CliqueTV.fr@SD" site_id="1754">Clique TV</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="CrimeDistrict.fr@SD" site_id="1128">Crime District</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="CuriosityChannel.de@SD" site_id="396">Curiosity Channel</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="DAZNFAST.de@HD" site_id="1452">DAZN</channel>
+  <channel site="tv.blue.ch" lang="es" xmltv_id="DePeliculaEuropa.mx@SD" site_id="117">De Pelicula</channel>
+  <channel site="tv.blue.ch" lang="ro" xmltv_id="Digi24.ro@SD" site_id="1650">Digi 24</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="DiscoveryChannel.de@SD" site_id="122">Discovery Channel D</channel>
+  <channel site="tv.blue.ch" lang="hu" xmltv_id="Duna.hu@SD" site_id="139">Duna</channel>
+  <channel site="tv.blue.ch" lang="hu" xmltv_id="DunaWorld.hu@SD" site_id="140">Duna World</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="ElWatania1.tn@SD" site_id="1673">Tunisie Nationale</channel>
+  <channel site="tv.blue.ch" lang="uk" xmltv_id="EnterFilm.ua@SD" site_id="2084">Enter-Film</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="ExtremeSportsChannel.nl@SD" site_id="1555">Extreme Sports</channel>
+  <channel site="tv.blue.ch" lang="sq" xmltv_id="FaxNews.al@SD" site_id="1895">Fax News</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="FixFoxi.de@SD" site_id="1792">Fix &amp; Foxi TV</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="FolxMusicTelevision.de@SD" site_id="180">folx.tv</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="GINXTV.uk@SD" site_id="1408">Ginx TV</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="GolfChannel.fr@SD" site_id="192">Golf Channel</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="Junior.de@SD" site_id="224">Junior</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="KTO.fr@SD" site_id="232">KTO</channel>
+  <channel site="tv.blue.ch" lang="hu" xmltv_id="M1.hu@SD" site_id="1528">M1</channel>
+  <channel site="tv.blue.ch" lang="hu" xmltv_id="M2.hu@SD" site_id="1527">M2</channel>
+  <channel site="tv.blue.ch" lang="hu" xmltv_id="M5.hu@SD" site_id="1531">M5</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="MCMTop.fr@SD" site_id="255">MCM Top</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="MotorTrend.it@SD" site_id="1384">Discovery Turbo</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="MuseumTVEnglish.fr@SD" site_id="2149">Museum TV 4K</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="MySports2.ch@SD" site_id="1544">MySports 2 D</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="MySports3.ch@SD" site_id="1545">MySports 3 D</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="MySports4.ch@SD" site_id="1546">MySports 4 D</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="MySports5.ch@SD" site_id="1547">MySports 5 D</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="MySports6.ch@SD" site_id="1548">MySports 6 D</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="MySports7.ch@SD" site_id="1549">MySports 7 D</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="MySports8.ch@SD" site_id="1550">MySports 8 D</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="MySports9.ch@SD" site_id="1551">MySports 9 D</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="NRJ12.fr@SD" site_id="293">NRJ12</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="NationalGeographicWild.fr@SD" site_id="283">National Geographic Wild F</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="Nickelodeon.fr@Plus1" site_id="1977">nickelodeon+1</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="OCSChoc.fr@SD" site_id="1229">OCS Choc</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="OCSGeants.fr@SD" site_id="1230">OCS Géants</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="OCSMax.fr@SD" site_id="1227">OCS Max</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="ORF2.at@SD" site_id="302">ORF 2</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="ORFIII.at@SD" site_id="1222">ORF 3</channel>
+  <channel site="tv.blue.ch" lang="ro" xmltv_id="PROTVInternational.ro@SD" site_id="321">Pro TV International</channel>
+  <channel site="tv.blue.ch" lang="sr" xmltv_id="PinkExtra.rs@SD" site_id="309">Pink Extra</channel>
+  <channel site="tv.blue.ch" lang="sr" xmltv_id="PinkFilm.rs@SD" site_id="310">Pink Film</channel>
+  <channel site="tv.blue.ch" lang="sr" xmltv_id="PinkFolk1.rs@SD" site_id="1413">Pink Folk</channel>
+  <channel site="tv.blue.ch" lang="sr" xmltv_id="PinkKids.rs@SD" site_id="311">Pink Kids</channel>
+  <channel site="tv.blue.ch" lang="sr" xmltv_id="PinkPlus.rs@SD" site_id="314">Pink Plus</channel>
+  <channel site="tv.blue.ch" lang="sr" xmltv_id="PinkReality.rs@SD" site_id="1459">Pink Reality</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="PulsAcht.ch@SD" site_id="325">Puls 8</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="RMCSport4.fr@SD" site_id="1275">RMC Sport 4</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="RSILa1.ch@SD" site_id="356">RSI LA 1</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="RSILa2.ch@SD" site_id="357">RSI LA 2</channel>
+  <channel site="tv.blue.ch" lang="pt" xmltv_id="RTPMundo.pt@SD" site_id="365">RTP Mundo</channel>
+  <channel site="tv.blue.ch" lang="pt" xmltv_id="RTPNoticias.pt@HD" site_id="1484">RTP Notícias</channel>
+  <channel site="tv.blue.ch" lang="sr" xmltv_id="RTRSTV.ba@SD" site_id="324">PTPC</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="RTS1.ch@SD" site_id="369">RTS 1</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="RTS2.ch@SD" site_id="367">RTS 2</channel>
+  <channel site="tv.blue.ch" lang="sq" xmltv_id="RTVDukagjini.xk@SD" site_id="1446">TV Dukagjini</channel>
+  <channel site="tv.blue.ch" lang="ru" xmltv_id="RTVi.ru@SD" site_id="371">RTVi</channel>
+  <channel site="tv.blue.ch" lang="pt" xmltv_id="RecordTVEuropa.pt@SD" site_id="347">Record TV</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="RudawTV.iq@SD" site_id="372">Rudaw TV</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="S1.ch@SD" site_id="374">S1</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="SRFzwei.ch@SD" site_id="401">SRF zwei</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="ShowMax.tr@SD" site_id="1297">Showmax</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="ShowTV.tr@SD" site_id="383">Show Türk</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="SkyOne.de@SD" site_id="1123">Sky 1</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="SkySport1.de@SD" site_id="505">Sky Sport 1</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="SkySport2.de@SD" site_id="392">Sky Sport 2</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="SkySportBundesliga10.de@SD" site_id="1581">Sky Bundesliga 10</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="SonyChannel.de@SD" site_id="1083">AXN White</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="Spike.it@SD" site_id="1347">Spike</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="StarTV.ch@SD" site_id="405">Star TV</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="StarTV.tr@SD" site_id="406">Star TV Tur</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="Swiss1.ch@SD" site_id="1223">SWISS1</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="TGRTEurope.tr@SD" site_id="602">TGRT EU</channel>
+  <channel site="tv.blue.ch" lang="pt" xmltv_id="TPAi.ao@SD" site_id="1685">TPA Internacional</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="TRTBelgesel.tr@SD" site_id="1478">TRT Belgesel</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="TRTCocuk.tr@SD" site_id="1477">TRT Çocuk</channel>
+  <channel site="tv.blue.ch" lang="ku" xmltv_id="TRTKurdi.tr@SD" site_id="619">TRT Kurdi</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="TRTMuzik.tr@SD" site_id="1480">TRT Müzik</channel>
+  <channel site="tv.blue.ch" lang="tr" xmltv_id="TRTTurk.tr@SD" site_id="620">TRT Türk</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="TV2000.it@SD" site_id="633">TV2000</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="TV24.ch@SD" site_id="634">TV24</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="TV25.ch@SD" site_id="665">TV25</channel>
+  <channel site="tv.blue.ch" lang="sr" xmltv_id="TVDugaPlus.rs@SD" site_id="1662">TV Duga+</channel>
+  <channel site="tv.blue.ch" lang="pt" xmltv_id="TVIFiccao.pt@SD" site_id="1487">V+TVI</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="TVO.ch@SD" site_id="641">TVO</channel>
+  <channel site="tv.blue.ch" lang="pl" xmltv_id="TVPInfo.pl@SD" site_id="2066">TVP Info</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="Tele1.ch@SD" site_id="570">Tele 1</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="TeleBarn.ch@SD" site_id="572">Tele Bärn</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="TeleD.ch@SD" site_id="574">Tele D</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="TeleM1.ch@SD" site_id="575">Tele M1</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="TeleTicino.ch@SD" site_id="578">Tele Ticino</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="TeleTop.ch@SD" site_id="579">Tele Top</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="TeleZ.ch@SD" site_id="583">Tele Z</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="Telebasel.ch@SD" site_id="586">Telebasel</channel>
+  <channel site="tv.blue.ch" lang="es" xmltv_id="Teledeporte.es@SD" site_id="1696">Teledeporte</channel>
+  <channel site="tv.blue.ch" lang="es" xmltv_id="TlnovelasEuropa.mx@SD" site_id="608">Tlnovelas</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="Toonami.fr@SD" site_id="1330">WarnerTV Next</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="TopCalcio24.it@SD" site_id="1667">Top Calcio 24</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="CinPolar.tv" site_id="98">Ciné Polar</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="ExtremeSport.tv" site_id="173">Extreme Sport</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="FineLiving.tv" site_id="177">Fine Living</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="MTVMusic24.tv" site_id="272">MTV Music 24</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="MyCuisine.tv" site_id="1284">My Cuisine</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="blueSportEvent1.tv" site_id="661">blue Sport Event 1</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="WDRFernsehen.de" site_id="654">WDR</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="WarnerTV.fr@SD" site_id="1329">Warner TV</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="WeltderWunderTV.de@SD" site_id="655">Welt der Wunder TV</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="automotorundsportchannel.de@SD" site_id="1783">auto motor sport</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="hrfernsehen.de@SD" site_id="205">HR</channel>
+  <channel site="tv.blue.ch" lang="de" xmltv_id="rbbFernsehen.de@SD" site_id="342">RBB</channel>
+  </channels>

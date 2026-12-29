@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="movistarplus.es" lang="es" xmltv_id="DAZN2.uk@Belgium" site_id="M2SD">DAZN 2</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="DKISS.es@SD" site_id="DKISS">DKISS</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="DramaporMovistarPlusPlus.es@SD" site_id="CPCOLE">M+ Drama</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="Gol.es@SD" site_id="GOL">GOL</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="LaLigaTV2porMovistarPlusPlus.es@SD" site_id="MLIG1">M+ LALIGA 2</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="LaLigaTV3porMovistarPlusPlus.es@SD" site_id="MLIG2">M+ LALIGA 3</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="TEN.es@SD" site_id="TEN">Ten</channel>
+  </channels>

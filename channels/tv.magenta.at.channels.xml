@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv.magenta.at" lang="de" xmltv_id="BonGusto.de@HD" site_id="207381032322">Bongusto HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="ComedyCentral.at@SD" site_id="206969384229">Comedy Central</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="CrimePlusInvestigation.de@HD" site_id="207382568024">Crime + Investigation HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="GEOTelevision.de@HD" site_id="207381032285">GEO Television HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="HRT1.hr@HD" site_id="207382568053">HRT TV1 HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="Hayat.ba@SD" site_id="207381032405">Hayat</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="KinoweltTV.de@HD" site_id="206969384018">Kinowelt TV HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="ProSiebenFun.de@HD" site_id="206966824407">ProSieben FUN HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="RTLCrime.de@HD" site_id="207381032332">RTL Crime HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="RTLLiving.de@HD" site_id="207381032331">RTL Living HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="RTLPassion.de@HD" site_id="207382568087">RTL Passion HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="RTSSvet.rs@HD" site_id="206969896252">RTS Svet HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="SAT1emotions.de@HD" site_id="207382568112">SAT.1 emotions HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="SRFinfo.ch@HD" site_id="206966824029">SRF info HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="SYFY.de@HD" site_id="206969384001">Syfy HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="SkyCinemaBestOf.de@HD" site_id="207381032336">Sky Cinema Best of HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="SkyCinemaFun.de@HD" site_id="207382568104">Sky Cinema Fun HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="SkyCinemaThriller.de@HD" site_id="207381032392">Sky Cinema Thriller HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="SkyReplay.de@HD" site_id="207382568156">Sky Replay HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="SpiegelGeschichte.de@HD" site_id="207382568027">Spiegel Geschichte HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="SportdigitalFUSSBALL.de@HD" site_id="206967336053">SPORTDIGITAL FUSSBALL HD</channel>
+  <channel site="tv.magenta.at" lang="de" xmltv_id="kabeleinsClassics.de@HD" site_id="207382568111">kabel eins CLASSICS HD</channel>
+  </channels>

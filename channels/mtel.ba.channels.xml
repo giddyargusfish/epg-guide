@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="mtel.ba" lang="bs" xmltv_id="ALJazeeraBalkans.mtel" site_id="iptv#ch-25-al-jazeera-balkans">AL Jazeera Balkans</channel>
+  <channel site="mtel.ba" lang="bs" xmltv_id="CINEMAX2.mtel" site_id="msat#ch-106-cinemax-2">CINEMAX 2</channel>
+  <channel site="mtel.ba" lang="bs" xmltv_id="FASTFUNBOX.mtel" site_id="iptv#ch-70-fast-funbox">FAST&amp;FUNBOX</channel>
+  <channel site="mtel.ba" lang="bs" xmltv_id="NarodnaTV.mtel" site_id="msat#ch-insta-tv">Narodna TV</channel>
+  <channel site="mtel.ba" lang="bs" xmltv_id="PINKFOLK2.mtel" site_id="iptv#ch-203-pink-folk-2">PINK FOLK 2</channel>
+  <channel site="mtel.ba" lang="bs" xmltv_id="StudioB.mtel" site_id="msat#ch-355-studio-b">Studio B</channel>
+  </channels>

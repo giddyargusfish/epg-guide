@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv.post.lu" lang="nl" xmltv_id="RTL7.nl@SD" site_id="794caad0-8099-11e9-b5ca-f345a2ed0fbe">RTL 7</channel>
+  <channel site="tv.post.lu" lang="nl" xmltv_id="RTL8.nl@SD" site_id="88bd26c0-8099-11e9-b5ca-f345a2ed0fbe">RTL 8</channel>
+  <channel site="tv.post.lu" lang="de" xmltv_id="ServusTVDeutschland.de@SD" site_id="a4cb41d0-8094-11e9-b5ca-f345a2ed0fbe">Servus TV</channel>
+  <channel site="tv.post.lu" lang="de" xmltv_id="SkyCinemaFamily.de@SD" site_id="c435eb80-81e6-11e9-b43b-9d7b168e6372">Sky Cinema Family HD</channel>
+  <channel site="tv.post.lu" lang="de" xmltv_id="SkySport10.de@SD" site_id="9099dcc0-81e4-11e9-b43b-9d7b168e6372">Sky Sport 10</channel>
+  <channel site="tv.post.lu" lang="de" xmltv_id="ComedyCentralVIVA.tv" site_id="3b881a00-836d-11e9-a0f7-b16899773165">Comedy Central VIVA</channel>
+  </channels>

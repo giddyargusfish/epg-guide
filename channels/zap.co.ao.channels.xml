@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="zap.co.ao" lang="pt" xmltv_id="Biggs.pt@SD" site_id="2176">Biggs</channel>
+  <channel site="zap.co.ao" lang="pt" xmltv_id="FoxComedy.pt@SD" site_id="2116">FOX Comedy</channel>
+  <channel site="zap.co.ao" lang="pt" xmltv_id="FoxCrime.pt@SD" site_id="2114">FOX Crime</channel>
+  <channel site="zap.co.ao" lang="pt" xmltv_id="FoxMovies.pt@SD" site_id="2177">FOX Movies</channel>
+  <channel site="zap.co.ao" lang="pt" xmltv_id="TeleNovelas.zap" site_id="2303">Tele Novelas</channel>
+  </channels>

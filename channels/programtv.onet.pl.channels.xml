@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="programtv.onet.pl" lang="pl" xmltv_id="ActiveFamily.pl@SD" site_id="active-family-300">Active Family</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="AleKinoPlus.pl@SD" site_id="ale-kino-319">Ale kino+</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="AnimalPlanet.pl@SD" site_id="animal-planet-hd-284">Animal Planet HD</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="BBCBrit.uk@Poland" site_id="bbc-brit-275">BBC Brit</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="Bollywood.ru@HD" site_id="bollywood-hd-530">Bollywood HD</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CBeebies.pl@SD" site_id="bbc-cbeebies-2">BBC CBeebies</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CanalPlus1.pl@SD" site_id="canal-1-295">CANAL+ 1</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CanalPlusDokument.pl@SD" site_id="canal-discovery-307">CANAL+ DOKUMENT</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CanalPlusFilm.pl@SD" site_id="canal-film-320">CANAL+ Film</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CanalPlusPremium.pl@SD" site_id="canal-246">CANAL+ PREMIUM</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CanalPlusSeriale.pl@SD" site_id="canal-seriale-293">CANAL+ Seriale</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CanalPlusSport2.pl@SD" site_id="canal-sport-2-15">CANAL+ Sport 2</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CanalPlusSport3.pl@SD" site_id="canal-sport-3-674">CANAL+ Sport 3</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CanalPlusSport4.pl@SD" site_id="canal-sport-4-675">CANAL+ Sport 4</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="CrimePlusInvestigationPolsat.pl@SD" site_id="ci-polsat-257">CI Polsat</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="DTX.pl@SD" site_id="discovery-turbo-xtra-239">DTX</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="DaVinci.pl@SD" site_id="da-vinci-learning-83">Da Vinci</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="DiscoPoloMusic.pl@SD" site_id="disco-polo-music-191">Disco Polo Music</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="DiscoveryChannel.pl@SD" site_id="discovery-channel-202">Discovery Channel</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="DiscoveryHistoria.pl@SD" site_id="discovery-historia-54">Discovery Historia</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="DiscoveryLife.pl@HD" site_id="discovery-life-187">Discovery Life</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="DisneyChannel.pl@SD" site_id="disney-channel-478">Disney Channel</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="DisneyJunior.pl@SD" site_id="disney-junior-469">Disney Junior</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="DisneyXD.pl@SD" site_id="disney-xd-235">Disney XD</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="E.pl@HD" site_id="e-entertainment-hd-169">E! Entertainment HD</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="ElevenSports1.pl@SD" site_id="eleven-208">Eleven Sports 1</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="ElevenSports2.pl@SD" site_id="eleven-sports-212">Eleven Sports 2</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="ElevenSports3.pl@SD" site_id="eleven-extra-531">Eleven Sports 3</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="ElevenSports4.pl@SD" site_id="eleven-sports-4-607">Eleven Sports 4</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="FightKlub.pl@SD" site_id="fightklub-78">Fightklub</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="FoodNetwork.pl@SD" site_id="polsat-food-157">Food Network</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="Fox.pl@SD" site_id="fox-127">FX</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="FoxComedy.pl@SD" site_id="fox-comedy-75">FX Comedy</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="GolfChannel.pl@SD" site_id="golf-channel-553">Golf Channel</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="HBO3.pl@HD" site_id="hbo-3-hd-28">HBO3 HD</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="HGTV.pl@SD" site_id="tvn-meteo-active-79">HGTV</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="History.pl@SD" site_id="history-91">HISTORY</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="InvestigationDiscovery.pl@SD" site_id="id-117">ID</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="KinoPolskaMuzyka.pl@SD" site_id="kino-polska-muzyka-426">Kino Polska Muzyka</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="MTV.pl@SD" site_id="mtv-polska-7">MTV Polska</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="Metro.pl@SD" site_id="metro-535">METRO</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="MiniMiniPlus.pl@SD" site_id="minimini-236">MiniMini+</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="Motowizja.pl@SD" site_id="motowizja-178">Motowizja</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="NSportPlus.pl@SD" site_id="nsport-19">CANAL+ Sport 5</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="NatGeoPeople.pl@SD" site_id="nat-geo-people-625">Nat Geo People</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="NickJr.pl@SD" site_id="nick-jr-45">Nick Jr.</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="Nickelodeon.pl@SD" site_id="nickelodeon-42">Nickelodeon</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="Nicktoons.pl@SD" site_id="nickelodeon-hd-44">Nicktoons</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="NowaTV.pl@SD" site_id="nowa-tv-528">Nowa TV</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="PlanetePlus.pl@HD" site_id="planete-hd-432">Planete+ HD</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="PolsatComedyCentralExtra.pl@HD" site_id="comedy-central-family-hd-612">Polsat Comedy Central Extra HD</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="PolsatJimJam.pl@SD" site_id="polsat-jimjam-89">Polsat JimJam</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="PolsatMusic.pl@SD" site_id="polsat-music-564">Polsat Music</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="PolsatSportNews.pl@SD" site_id="polsat-sport-news-431">Polsat Sport News</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="RomanceTV.pl@SD" site_id="romance-tv-129">Romance TV</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="SciFi.pl@SD" site_id="scifi-universal-20">SCI FI</channel>
+  <channel site="programtv.onet.pl" lang="de" xmltv_id="SkyCinemaSpecial.de@SD" site_id="sky-nostalgie-421">Sky Cinema Special</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="SportKlub.pl@SD" site_id="sportklub-29">Sportklub</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="SundanceTV.pl@SD" site_id="sundance-channel-237">Sundance TV</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TLC.pl@SD" site_id="tlc-238">TLC</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TVN24BiS.pl@SD" site_id="tvn-24-biznes-i-swiat-6">TVN24 BiS</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TVNFabula.pl@SD" site_id="tvn-fabula-4">TVN Fabuła</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TVNStyle.pl@SD" site_id="tvn-style-472">TVN Style</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="Tele5.pl@SD" site_id="tele-5-352">Tele 5</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TeletoonPlus.pl@SD" site_id="teletoon-232">teleTOON+</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TravelChannel.pl@SD" site_id="travel-channel-201">Travel Channel</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="VOXMusicTV.pl@SD" site_id="vox-music-tv-193">VOX Music TV</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="WPTV.pl@SD" site_id="wp-532">WP</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="WPolscePL.pl@SD" site_id="wpolsce-pl-635">wPolsce.pl</channel>
+  <channel site="programtv.onet.pl" lang="pl" xmltv_id="WarnerTV.pl@HD" site_id="tnt-hd-220">Warner TV HD</channel>
+  </channels>

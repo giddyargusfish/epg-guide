@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="clarotvmais.com.br" lang="pt" xmltv_id="BBCWORLDNEWS.clarotvmais" site_id="67">BBC WORLD NEWS</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="CNNINTERNATIONAL.clarotvmais" site_id="177">CNN INTERNATIONAL</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="COMBATEHD.clarotvmais" site_id="114">COMBATE HD</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="CULTURAHD.clarotvmais" site_id="175">CULTURA HD</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="DISCOVERYHOMEHEALTHHD.clarotvmais" site_id="8">DISCOVERY HOME&amp;HEALTH HD</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="FASHIONTV.clarotvmais" site_id="76">FASHION TV</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="FILMARTS.clarotvmais" site_id="51">FILM &amp; ARTS</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="MTVLIVE.clarotvmais" site_id="179">MTV LIVE</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="PREMIERE2HD.clarotvmais" site_id="108">PREMIERE 2 HD</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="PREMIERE3HD.clarotvmais" site_id="109">PREMIERE 3 HD</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="PREMIERE4HD.clarotvmais" site_id="110">PREMIERE 4 HD</channel>
+  <channel site="clarotvmais.com.br" lang="pt" xmltv_id="PREMIERE6HD.clarotvmais" site_id="112">PREMIERE 6 HD</channel>
+  </channels>

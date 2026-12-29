@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="programacion-tv.elpais.com" lang="es" xmltv_id="Boing.es@SD" site_id="665">Boing</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="CanalHollywood.es@SD" site_id="61">Hollywood</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="CazayPesca.es@SD" site_id="386">Caza y Pesca</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="CineporMovistarPlusPlus.es@SD" site_id="845">Movistar Estrenos</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="DMAX.es@SD" site_id="475">DMAX</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="DisneyChannel.es@SD" site_id="175">Disney Channel</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="FactoriadeFiccion.es@SD" site_id="506">FDF Telecinco</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="TNT.es@SD" site_id="577">Warner TV</channel>
+  </channels>

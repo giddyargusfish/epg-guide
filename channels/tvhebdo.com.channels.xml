@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tvhebdo.com" lang="fr" xmltv_id="AlphaSat.gr@SD" site_id="alph/ALPH">ALPHA</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="BET.ca@SD" site_id="bet/BET">BLACK ENTERTAINMENT</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="BNNBloomberg.ca@SD" site_id="bnnb/BNNB">BNN Bloomberg</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="CFMTDT.ca@SD" site_id="omni/CFMT">Omni 1</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="CTVComedyChannel.ca@East" site_id="cmdy/CMDY">CTV Comedy SD</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="CTVLifeChannel.ca@SD" site_id="clif/CLIF">CTV LIFE SD</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="CookingChannel.ca@SD" site_id="cook/COOK">Cooking Channel SD</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="Crave1.ca@SD" site_id="crv/CRV">Crave 1</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="DiscoveryVelocity.ca@SD" site_id="dvel/DVEL">Discovery Velocity</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="HBO1.ca@SD" site_id="tmn/HBO">HBO</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="MTV.ca@SD" site_id="mtvc/MTVC">MTV Canada</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="MTV2.ca@SD" site_id="raze/MTV2">Razer</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="OLN.ca@SD" site_id="oln/OLN">OUTDOOR LIFE</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="OWN.ca@SD" site_id="ownh/OWN">OWN Canada</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="SuperChannelHeartHome.ca@SD" site_id="sc2/SC2">Super Channel 2</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="SuperChannelVault.ca@SD" site_id="sc3/SC3">Super Channel 3</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="TPlusE.ca@SD" site_id="trav/TRAV">Travel &amp; Escape</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="TSC.ca@SD" site_id="tsc/SHOP">The Shopping Channel</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="CinpopHD.tvhebdo" site_id="cpop/POPHD">Ciné-pop HD</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="FOXSportsRacing.tvhebdo" site_id="speed/FSRHD">FOX Sports Racing</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="SportsNetOneHD.tvhebdo" site_id="snet/SNOHD">Sports Net One HD</channel>
+  <channel site="tvhebdo.com" lang="fr" xmltv_id="SuperChannel2HD.tvhebdo" site_id="sc2/SC2HD">Super Channel 2 HD</channel>
+  </channels>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tvgids.nl" lang="nl" xmltv_id="CBSReality.nl@SD" site_id="cbsreality">CBS Reality</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="NET5.nl@HD" site_id="net5">NET 5</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="NPO1extra.nl@HD" site_id="npo1extra">NPO 1 extra</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="NPO2extra.nl@HD" site_id="npo2extra">NPO 2 extra</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="NPOPolitiekenNieuws.nl@HD" site_id="npopolitiek">NPO Politiek</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="PebbleTV.nl@SD" site_id="pebbletv">Pebble TV</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="STARChannel.nl@HD" site_id="starchannel">STAR Channel</channel>
+  </channels>

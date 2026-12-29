@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="epgshare01.online" lang="en" xmltv_id="AlJazeera.qa@Arabic" site_id="DISTROTV1#Al.Jazeera.distro">Al Jazeera</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="1Magic.epgshare01" site_id="NG1#1.Magic.ng">1 Magic</channel>
+  <channel site="epgshare01.online" lang="nl" xmltv_id="24Kitchen.epgshare01" site_id="NL1#24Kitchen.nl">24Kitchen</channel>
+  <channel site="epgshare01.online" lang="da" xmltv_id="2Sport.epgshare01" site_id="DK1#2Sport.dk">2Sport</channel>
+  <channel site="epgshare01.online" lang="da" xmltv_id="3Sport.epgshare01" site_id="DK1#3Sport.dk">3Sport</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="4Music.epgshare01" site_id="UK1#4Music.uk">4Music</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="4Seven.epgshare01" site_id="CH1#4Seven.ch">4Seven</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="5ACTION.epgshare01" site_id="UK1#5ACTION.uk">5ACTION</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="5SELECT.epgshare01" site_id="UK1#5SELECT.uk">5SELECT</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="92News.epgshare01" site_id="UK1#92.News.uk">92 News</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="ABPGanga.epgshare01" site_id="DISTROTV1#ABP.Ganga.distro">ABP Ganga</channel>
+  <channel site="epgshare01.online" lang="fr" xmltv_id="ABXPLORE.epgshare01" site_id="BE2#ABXPLORE.be">ABXPLORE</channel>
+  <channel site="epgshare01.online" lang="fr" xmltv_id="ALARABIYA.epgshare01" site_id="FR1#AL.ARABIYA.fr">AL ARABIYA</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="ALHurraHD.epgshare01" site_id="SA2#en##AL.Hurra.HD.sa">AL Hurra HD</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="ALHurraIraqHD.epgshare01" site_id="SA2#en##AL.Hurra.Iraq.HD.sa">AL Hurra Iraq HD</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="ARCADIAworldTV.epgshare01" site_id="CH1#ARCADIA.world.TV.ch">ARCADIA world TV</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="ARYMusik.epgshare01" site_id="CA1#ARY.Musik.ca">ARY Musik</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="ATNNews.epgshare01" site_id="CA1#ATN.-.News.ca">ATN - News</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="AfricaMagicUrban.epgshare01" site_id="ZA1#Africa.Magic.Urban.za">Africa Magic Urban</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="AhlulbaytTV.epgshare01" site_id="UK1#Ahlulbayt.TV.uk">Ahlulbayt TV</channel>
+  <channel site="epgshare01.online" lang="tr" xmltv_id="AlQuranAlKareem.epgshare01" site_id="TR1#Al.Quran.Al.Kareem.tr">Al Quran Al Kareem</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="AlSaeedah.epgshare01" site_id="EG1#AlSaeedah.eg">AlSaeedah</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="AlShams.epgshare01" site_id="EG1#Al.Shams.eg">Al Shams</channel>
+  <channel site="epgshare01.online" lang="fr" xmltv_id="Arryadia.epgshare01" site_id="FR1#Arryadia.fr">Arryadia</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="ArtaNews.epgshare01" site_id="CH1#Arta.News.ch">Arta News</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="AutoMotorSport.epgshare01" site_id="DE1#Auto.Motor.Sport.de">Auto Motor Sport</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="B4UAflam.epgshare01" site_id="SA2#en##B4U.Aflam.sa">B4U Aflam</channel>
+  <channel site="epgshare01.online" lang="pl" xmltv_id="BBCCBeebies.epgshare01" site_id="PL1#BBC.CBeebies.pl">BBC CBeebies</channel>
+  <channel site="epgshare01.online" lang="mt" xmltv_id="BBCEntertainment.epgshare01" site_id="MT1#BBC.Entertainment.mt">BBC Entertainment</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="BBCParliament.epgshare01" site_id="CH1#BBC.Parliament.ch">BBC Parliament</channel>
+  <channel site="epgshare01.online" lang="fr" xmltv_id="BBLACKClassik.epgshare01" site_id="FR1#BBLACK.Classik.fr">BBLACK Classik</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="BEINMOVIESFAMILY.epgshare01" site_id="EG1#BEIN.MOVIES.FAMILY.eg">BEIN MOVIES FAMILY</channel>
+  <channel site="epgshare01.online" lang="tr" xmltv_id="Beinsports.epgshare01" site_id="TR1#Beinsports.tr">Beinsports</channel>
+  <channel site="epgshare01.online" lang="tr" xmltv_id="Beinsports4.epgshare01" site_id="TR1#Beinsports.4.tr">Beinsports 4</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="BilkanalenAutoMotorogSportTV.epgshare01" site_id="SE1#Bilkanalen.Auto.Motor.og.Sport.TV.se">Bilkanalen Auto Motor og Sport TV</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="BoxHits.epgshare01" site_id="UK1#Box.Hits.uk">Box Hits</channel>
+  <channel site="epgshare01.online" lang="fr" xmltv_id="CANALTOP14.epgshare01" site_id="FR1#CANAL+.TOP14.fr">CANAL+ TOP14</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="CBCCharlottetownCBCT.epgshare01" site_id="CA1#CBC.Charlottetown.(CBCT).ca">CBC Charlottetown (CBCT)</channel>
+  <channel site="epgshare01.online" lang="pl" xmltv_id="CBSEuropa.epgshare01" site_id="PL1#CBS.Europa.pl">CBS Europa</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="CHANNELNEWSASIA.epgshare01" site_id="PH1#CHANNEL.NEWS.ASIA.ph">CHANNEL NEWS ASIA</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="CLAROSPORTS.epgshare01" site_id="UY1#CLAROSPORTS.uy">CLAROSPORTS</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreFirst.epgshare01" site_id="SE1#C.More.First.se">C More First</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreFotboll.epgshare01" site_id="SE1#C.More.Fotboll.se">C More Fotboll</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreGolf.epgshare01" site_id="SE1#C.More.Golf.se">C More Golf</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreHits.epgshare01" site_id="SE1#C.More.Hits.se">C More Hits</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreHockey.epgshare01" site_id="SE1#C.More.Hockey.se">C More Hockey</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreLive2.epgshare01" site_id="SE1#C.More.Live.2.se">C More Live 2</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreLive3.epgshare01" site_id="SE1#C.More.Live.3.se">C More Live 3</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreLive4.epgshare01" site_id="SE1#C.More.Live.4.se">C More Live 4</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreLive5.epgshare01" site_id="SE1#C.More.Live.5.se">C More Live 5</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreSeries.epgshare01" site_id="SE1#C.More.Series.se">C More Series</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="CMoreStars.epgshare01" site_id="SE1#C.More.Stars.se">C More Stars</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="CNNENESPAOL.epgshare01" site_id="UY1#CNN.EN.ESPAÑOL.uy">CNN EN ESPAÑOL</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="COLORSORIYA.epgshare01" site_id="IN4#COLORS.ORIYA.in">COLORS ORIYA</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="CRIMEINVESTIGATION.epgshare01" site_id="DE1#CRIME.+.INVESTIGATION.de">CRIME + INVESTIGATION</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="CTV2BarrieCKVRDT.epgshare01" site_id="CA1#CTV2.Barrie.(CKVR-DT).ca">CTV2 Barrie (CKVR-DT)</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="CTVCJCHHalifax.epgshare01" site_id="CA1#CTV.(CJCH).Halifax.ca">CTV (CJCH) Halifax</channel>
+  <channel site="epgshare01.online" lang="ro" xmltv_id="Canal33.epgshare01" site_id="RO1#Canal.33.ro">Canal 33</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="CanalDecasa.epgshare01" site_id="SV1#Canal.Decasa.sv">Canal Decasa</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="CanalTrece.epgshare01" site_id="CO1#Canal.Trece.co">Canal Trece</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="Challenge.epgshare01" site_id="UK1#Challenge.uk">Challenge</channel>
+  <channel site="epgshare01.online" lang="fr" xmltv_id="Chrie25.epgshare01" site_id="FR1#Chérie.25.fr">Chérie 25</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="CinFamiz.epgshare01" site_id="CH1#Ciné+.Famiz.ch">Ciné+ Famiz</channel>
+  <channel site="epgshare01.online" lang="cs" xmltv_id="Cinemax1.epgshare01" site_id="CZ1#Cinemax.1.cz">Cinemax 1</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="Classica.epgshare01" site_id="ES1#Classica.es">Classica</channel>
+  <channel site="epgshare01.online" lang="pl" xmltv_id="ClubbingTV.epgshare01" site_id="PL1#Clubbing.TV.pl">Clubbing TV</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="Curiosity.epgshare01" site_id="AU1#Curiosity.au">Curiosity</channel>
+  <channel site="epgshare01.online" lang="he" xmltv_id="DAYSTAR.epgshare01" site_id="IL1#DAYSTAR.il">DAYSTAR</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="DAZNLALIGA.epgshare01" site_id="ES1#DAZN.LALIGA.es">DAZN LALIGA</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="DAZNLALIGA2.epgshare01" site_id="ES1#DAZN.LALIGA.2.es">DAZN LALIGA 2</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="DDGYANDARSHAN.epgshare01" site_id="IN4#DD.GYANDARSHAN.in">DD GYANDARSHAN</channel>
+  <channel site="epgshare01.online" lang="ro" xmltv_id="DIGIAnimalWorldHD.epgshare01" site_id="RO2#DIGI.Animal.World.(HD).ro">DIGI Animal World (HD)</channel>
+  <channel site="epgshare01.online" lang="ro" xmltv_id="DIGISport1HD.epgshare01" site_id="RO2#DIGI.Sport.1.(HD).ro">DIGI Sport 1 (HD)</channel>
+  <channel site="epgshare01.online" lang="ro" xmltv_id="DIGISport2HD.epgshare01" site_id="RO2#DIGI.Sport.2.(HD).ro">DIGI Sport 2 (HD)</channel>
+  <channel site="epgshare01.online" lang="ro" xmltv_id="DIGISport3HD.epgshare01" site_id="RO2#DIGI.Sport.3.(HD).ro">DIGI Sport 3 (HD)</channel>
+  <channel site="epgshare01.online" lang="ro" xmltv_id="DIGIWorldHD.epgshare01" site_id="RO2#DIGI.World.(HD).ro">DIGI World (HD)</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="DISCOVERYHDWORLD.epgshare01" site_id="IN4#DISCOVERY.HD.WORLD.in">DISCOVERY HD WORLD</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="DISCOVERYTLC.epgshare01" site_id="UY1#DISCOVERY.TLC.uy">DISCOVERY TLC</channel>
+  <channel site="epgshare01.online" lang="vi" xmltv_id="DaVinci.epgshare01" site_id="VN1#Da.Vinci.vn">Da Vinci</channel>
+  <channel site="epgshare01.online" lang="tr" xmltv_id="DaVinciLearning.epgshare01" site_id="TR3#Da.Vinci.Learning.tr">Da Vinci Learning</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="Discovery1.epgshare01" site_id="UK1#Discovery+1.uk">Discovery+1</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="Discovery2.epgshare01" site_id="AU1#Discoveryplus2.au">Discovery +2</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="DiscoveryHistory.epgshare01" site_id="IE1#Discovery.History.ie">Discovery History</channel>
+  <channel site="epgshare01.online" lang="tr" xmltv_id="DocuBox.epgshare01" site_id="TR3#DocuBox.tr">DocuBox</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="DubaiRacing1HD.epgshare01" site_id="SA2#en##Dubai.Racing.1.HD.sa">Dubai Racing 1 HD</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="DubaiRacing3.epgshare01" site_id="SA2#en##Dubai.Racing.3.sa">Dubai Racing 3</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="DunyaNews.epgshare01" site_id="UK1#Dunya.News.uk">Dunya News</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="EDGESPORT.epgshare01" site_id="PH2#EDGESPORT.ph">EDGESPORT</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="EXTREMESPORTS.epgshare01" site_id="DE1#EXTREME.SPORTS.de">EXTREME SPORTS</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="EZMALL.epgshare01" site_id="IN4#EZMALL.in">EZMALL</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="EmmanuelTV.epgshare01" site_id="ZA1#Emmanuel.TV.za">Emmanuel TV</channel>
+  <channel site="epgshare01.online" lang="ro" xmltv_id="FILMCAFE.epgshare01" site_id="RO1#FILM.CAFE.ro">FILM CAFE</channel>
+  <channel site="epgshare01.online" lang="cs" xmltv_id="FISHINGandHUNTINGUPC.epgshare01" site_id="CZ1#FISHING.and.HUNTING.(UPC).cz">FISHING and HUNTING (UPC)</channel>
+  <channel site="epgshare01.online" lang="bg" xmltv_id="FOXCrime.epgshare01" site_id="BG1#FOX.Crime.bg">FOX Crime</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="FOXLIFEFoxLife.epgshare01" site_id="PE1#FOX.LIFE.(FoxLife).pe">FOX LIFE (FoxLife)</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="FOXMoviesHDINT.epgshare01" site_id="BA1#FOX.Movies.HD.(INT).ba">FOX Movies HD (INT)</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="FOXNEWS.epgshare01" site_id="PH1#FOX.NEWS.ph">FOX NEWS</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="FOXSPORTS2.epgshare01" site_id="UY1#FOX.SPORTS.2.uy">FOX SPORTS 2</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="FOXSPORTS3.epgshare01" site_id="UY1#FOX.SPORTS.3.uy">FOX SPORTS 3</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="FUSSBALLTV1.epgshare01" site_id="DE1#FUSSBALL.TV.1.de">FUSSBALL.TV 1</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="FUSSBALLTV2.epgshare01" site_id="DE1#FUSSBALL.TV.2.de">FUSSBALL.TV 2</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="FUSSBALLTV3.epgshare01" site_id="DE1#FUSSBALL.TV.3.de">FUSSBALL.TV 3</channel>
+  <channel site="epgshare01.online" lang="da" xmltv_id="Family.epgshare01" site_id="DK1#Family.dk">Family</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="Film41.epgshare01" site_id="UK1#Film4+1.uk">Film4+1</channel>
+  <channel site="epgshare01.online" lang="hu" xmltv_id="FilmBoxStars.epgshare01" site_id="HU1#FilmBox.Stars.hu">FilmBox Stars</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="GALICIATV.epgshare01" site_id="UY1#GALICIA.TV.uy">GALICIA TV</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="GBNews.epgshare01" site_id="CH1#GB.News.ch">GB News</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="GEMINICOMEDY.epgshare01" site_id="IN4#GEMINI.COMEDY.in">GEMINI COMEDY</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="GEMINIMOVIES.epgshare01" site_id="IN4#GEMINI.MOVIES.in">GEMINI MOVIES</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="GEMINITV.epgshare01" site_id="IN4#GEMINI.TV.in">GEMINI TV</channel>
+  <channel site="epgshare01.online" lang="ro" xmltv_id="GINXEsportsTV.epgshare01" site_id="RO1#GINX.Esports.TV.ro">GINX Esports TV</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="GREATaction.epgshare01" site_id="UK1#GREAT!.action.uk">GREAT! action</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="GREATaction1.epgshare01" site_id="UK1#GREAT!action+1.uk">GREAT!action+1</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="GREATmovies1.epgshare01" site_id="UK1#GREAT!.movies+1.uk">GREAT! movies+1</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="GREATtv1.epgshare01" site_id="UK1#GREAT!.tv+1.uk">GREAT! tv+1</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="GlobalCIIIDT41Toronto.epgshare01" site_id="CA1#Global.(CIII-DT-41).Toronto.ca">Global (CIII-DT-41) Toronto</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="HDOutdoorChannel.epgshare01" site_id="SG1#(HD).Outdoor.Channel.sg">(HD) Outdoor Channel</channel>
+  <channel site="epgshare01.online" lang="he" xmltv_id="HealthChannel.epgshare01" site_id="IL1#Health.Channel.il">Health Channel</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="HidayatTV.epgshare01" site_id="UK1#Hidayat.TV.uk">Hidayat TV</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="ICITeleOntario.epgshare01" site_id="CA1#ICI.Tele.Ontario.ca">ICI Tele Ontario</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="IDHDINVESTIGATIONDISCOVERYHDInvestDiscoveryHD.epgshare01" site_id="PE1#ID.HD.-.INVESTIGATION.DISCOVERY.HD.(Invest.DiscoveryHD).pe">ID HD - INVESTIGATION DISCOVERY HD (Invest.DiscoveryHD)</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="Indradhanu.epgshare01" site_id="IN4#Indradhanu.in">Indradhanu</channel>
+  <channel site="epgshare01.online" lang="cs" xmltv_id="JOJCinema.epgshare01" site_id="CZ1#JOJ.Cinema.cz">JOJ Cinema</channel>
+  <channel site="epgshare01.online" lang="cs" xmltv_id="JOJFamily.epgshare01" site_id="CZ1#JOJ.Family.cz">JOJ Family</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="Jugoton.epgshare01" site_id="HR1#Jugoton.hr">Jugoton</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="JusticeCentral.epgshare01" site_id="US1#Justice.Central.us">Justice Central</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="KANALDDRAMAKanalDDrama.epgshare01" site_id="PE1#KANAL.D.DRAMA.(Kanal.D.Drama).pe">KANAL D DRAMA (Kanal D Drama)</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="Kanal10.epgshare01" site_id="SE1#Kanal.10.se">Kanal 10</channel>
+  <channel site="epgshare01.online" lang="fr" xmltv_id="Ketnet.epgshare01" site_id="BE2#Ketnet.be">Ketnet</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="KidzBopTV.epgshare01" site_id="PLEX1#plex.tv.Kidz.Bop.TV.plex">Kidz Bop TV</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="KuwaitDrama.epgshare01" site_id="EG1#Kuwait.Drama.eg">Kuwait Drama</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="LALIGATVBAR.epgshare01" site_id="ES1#LALIGA.TV.BAR.es">LALIGA TV BAR</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="LondonLive.epgshare01" site_id="UK1#London.Live.uk">London Live</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="LoveWorldHD.epgshare01" site_id="UK1#LoveWorld.HD.uk">LoveWorld HD</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="MASCHIC.epgshare01" site_id="UY1#MAS.CHIC.uy">MAS CHIC</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="MASTII.epgshare01" site_id="IN4#MASTII.in">MASTII</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="MSeries.epgshare01" site_id="ES1#M+.Series.es">M+ Series</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="MTV00S.epgshare01" site_id="CO1#MTV.00S.co">MTV 00S</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="MTV90S.epgshare01" site_id="PH2#MTV90S.ph">MTV90S</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="MTVBEATS.epgshare01" site_id="IN4#MTV.BEATS.in">MTV BEATS</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="MTVIgman.epgshare01" site_id="BA1#MTV.Igman.ba">MTV Igman</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="MadaniTV.epgshare01" site_id="SA2#en##Madani.TV.sa">Madani TV</channel>
+  <channel site="epgshare01.online" lang="cs" xmltv_id="MarkzaInternational.epgshare01" site_id="CZ1#Markíza.International.cz">Markíza International</channel>
+  <channel site="epgshare01.online" lang="sk" xmltv_id="Minimax.epgshare01" site_id="SK1#Minimax.sk">Minimax</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="MojaLoveHD.epgshare01" site_id="ZA1#Moja.Love.HD.za">Moja Love HD</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="More41.epgshare01" site_id="UK1#More4+1.uk">More4+1</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="MrBean.epgshare01" site_id="PLEX1#plex.tv.Mr..Bean.plex">Mr. Bean</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="Musawa.epgshare01" site_id="EG1#Musawa.eg">Musawa</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="N24DOKU.epgshare01" site_id="DE1#N24.DOKU.de">N24 DOKU</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="NATGEO.epgshare01" site_id="CO1#NAT.GEO.co">NAT GEO</channel>
+  <channel site="epgshare01.online" lang="es" xmltv_id="NATGEOKIDSNatGeoKids.epgshare01" site_id="PE1#NAT.GEO.KIDS.(Nat.Geo.Kids).pe">NAT GEO KIDS (Nat Geo Kids)</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="NATGEOWILD.epgshare01" site_id="PH1#NAT.GEO.WILD.ph">NAT GEO WILD</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="NEONews.epgshare01" site_id="UK1#NEO.News.uk">NEO News</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="NOW80s.epgshare01" site_id="UK1#NOW.80s.uk">NOW 80s</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="NOW90s.epgshare01" site_id="UK1#NOW.90s.uk">NOW 90s</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="NickJrToo.epgshare01" site_id="UK1#Nick.Jr..Too.uk">Nick Jr. Too</channel>
+  <channel site="epgshare01.online" lang="fr" xmltv_id="Nickelodon4Teen.epgshare01" site_id="FR1#Nickelodéon.4.Teen.fr">Nickelodéon 4 Teen</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="NigbatiTV.epgshare01" site_id="DISTROTV1#Nigbati.TV.distro">Nigbati TV</channel>
+  <channel site="epgshare01.online" lang="fr" xmltv_id="NoTl.epgshare01" site_id="BE2#NoTélé.be">NoTélé</channel>
+  <channel site="epgshare01.online" lang="el" xmltv_id="Novacinema1.epgshare01" site_id="GR1#Novacinema1.gr">Novacinema1</channel>
+  <channel site="epgshare01.online" lang="el" xmltv_id="Novacinema2.epgshare01" site_id="GR1#Novacinema2.gr">Novacinema2</channel>
+  <channel site="epgshare01.online" lang="el" xmltv_id="Novacinema4.epgshare01" site_id="GR1#Novacinema4.gr">Novacinema4</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="OSNTVCrime.epgshare01" site_id="SA2#en##OSN.TV.Crime.sa">OSN TV Crime</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="OSNTVMoviesComedy.epgshare01" site_id="SA2#en##OSN.TV.Movies.Comedy.sa">OSN TV Movies Comedy</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="OSNTVMoviesFamily.epgshare01" site_id="SA2#en##OSN.TV.Movies.Family.sa">OSN TV Movies Family</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="OSNTVNow.epgshare01" site_id="SA2#en##OSN.TV.Now.sa">OSN TV Now</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="OneSoccer.epgshare01" site_id="CA1#One.Soccer.ca">One Soccer</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PARAMOUNT.epgshare01" site_id="UY1#PARAMOUNT.uy">PARAMOUNT</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PASIONES.epgshare01" site_id="UY1#PASIONES.uy">PASIONES</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PBSAmerica.epgshare01" site_id="UK1#PBS.America.uk">PBS America</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="POPMax.epgshare01" site_id="UK1#POP.Max.uk">POP Max</channel>
+  <channel site="epgshare01.online" lang="sk" xmltv_id="PORTHDLIVE.epgshare01" site_id="SK1#:ŠPORT.HD.-.LIVE.sk">:ŠPORT HD - LIVE</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PREMIERSPORTS1.epgshare01" site_id="PH2#PREMIERSPORTS1.ph">PREMIERSPORTS1</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PREMIERSPORTS2.epgshare01" site_id="PH2#PREMIERSPORTS2.ph">PREMIERSPORTS2</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PTVGlobal.epgshare01" site_id="UK1#PTV.Global.uk">PTV Global</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PTVHome.epgshare01" site_id="PK1#PTV.Home.pk">PTV Home</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PTVNational.epgshare01" site_id="PK1#PTV.National.pk">PTV National</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PTVNews.epgshare01" site_id="PK1#PTV.News.pk">PTV News</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PTVSports.epgshare01" site_id="PK1#PTV.Sports.pk">PTV Sports</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PTVWorld.epgshare01" site_id="PK1#PTV.World.pk">PTV World</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PUNJABIHITS.epgshare01" site_id="IN4#PUNJABI.HITS.in">PUNJABI HITS</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="Pac12Network.epgshare01" site_id="PAC-12#Pac-12.Network.us">Pac-12 Network</channel>
+  <channel site="epgshare01.online" lang="pt" xmltv_id="PandaKIDS.epgshare01" site_id="PT1#Panda.KIDS.pt">Panda KIDS</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="ParamountPlusSeries.epgshare01" site_id="SE1#Paramount.Plus.Series.se">Paramount Plus Series</channel>
+  <channel site="epgshare01.online" lang="mt" xmltv_id="ParliamentChannel.epgshare01" site_id="MT1#Parliament.Channel.mt">Parliament Channel</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="PeoplesWeather.epgshare01" site_id="ZA1#Peoples.Weather.za">Peoples Weather</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="PinkHits2.epgshare01" site_id="BA1#Pink.Hits.2.ba">Pink Hits 2</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="PinkMusic2.epgshare01" site_id="BA1#Pink.Music.2.ba">Pink Music 2</channel>
+  <channel site="epgshare01.online" lang="bg" xmltv_id="Planeta.epgshare01" site_id="BG1#Planeta.bg">Planeta</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="QuestRed.epgshare01" site_id="UK1#Quest.Red.uk">Quest Red</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="RDSInfo.epgshare01" site_id="CA1#RDS.Info.ca">RDS Info</channel>
+  <channel site="epgshare01.online" lang="he" xmltv_id="ROTANA.epgshare01" site_id="IL1#ROTANA.il">ROTANA</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="RSILA2.epgshare01" site_id="CH1#RSI.LA.2.ch">RSI LA 2</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="RTEOneHD.epgshare01" site_id="IE1#RTE.One.HD.ie">RTE One HD</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="RTETwoHD.epgshare01" site_id="IE1#RTE.Two.HD.ie">RTE Two HD</channel>
+  <channel site="epgshare01.online" lang="pl" xmltv_id="RTSDeux.epgshare01" site_id="PL1#RTS.Deux.pl">RTS Deux</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="RacingUK.epgshare01" site_id="IE1#Racing.UK.ie">Racing UK</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="Really.epgshare01" site_id="UK1#Really.uk">Really</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SANTWANI.epgshare01" site_id="IN4#SANT.WANI.in">SANT WANI</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SIRIKANNADAALLTIME.epgshare01" site_id="IN4#SIRI.KANNADA-ALL.TIME.in">SIRI KANNADA-ALL TIME</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SKYMax.epgshare01" site_id="IE1#SKY.Max.ie">SKY Max</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SKYNEWS.epgshare01" site_id="NZ1#SKY.NEWS.nz">SKY NEWS</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="SPORT1.epgshare01" site_id="DE1#SPORT1+.de">SPORT1+</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SPORTSMAX.epgshare01" site_id="JM1#SPORTSMAX.jm">SPORTSMAX</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SUNMUSIC.epgshare01" site_id="IN4#SUN.MUSIC.in">SUN MUSIC</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SaltandLight.epgshare01" site_id="CA1#Salt.and.Light.ca">Salt and Light</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="SharjahSportHD.epgshare01" site_id="SA2#en##Sharjah.Sport.HD.sa">Sharjah Sport HD</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="SharqiyafromKalba.epgshare01" site_id="SA2#en##Sharqiya.from.Kalba.sa">Sharqiya from Kalba</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="Silverline.epgshare01" site_id="DE1#Silverline.de">Silverline</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkyArts.epgshare01" site_id="IE1#Sky.Arts.ie">Sky Arts</channel>
+  <channel site="epgshare01.online" lang="it" xmltv_id="SkyAtlantic.epgshare01" site_id="IT1#Sky.Atlantic.it">Sky Atlantic</channel>
+  <channel site="epgshare01.online" lang="pl" xmltv_id="SkyCinema24.epgshare01" site_id="PL1#Sky.Cinema.+.24.pl">Sky Cinema + 24</channel>
+  <channel site="epgshare01.online" lang="it" xmltv_id="SkyCinemaAction.epgshare01" site_id="IT1#Sky.Cinema.Action.it">Sky Cinema Action</channel>
+  <channel site="epgshare01.online" lang="it" xmltv_id="SkyCinemaComedy.epgshare01" site_id="IT1#Sky.Cinema.Comedy.it">Sky Cinema Comedy</channel>
+  <channel site="epgshare01.online" lang="it" xmltv_id="SkyCinemaDrama.epgshare01" site_id="IT1#Sky.Cinema.Drama.it">Sky Cinema Drama</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkyCinemaSelect.epgshare01" site_id="UK1#Sky.Cinema.Select.uk">Sky Cinema Select</channel>
+  <channel site="epgshare01.online" lang="pl" xmltv_id="SkyComedy.epgshare01" site_id="PL1#Sky.Comedy.pl">Sky Comedy</channel>
+  <channel site="epgshare01.online" lang="it" xmltv_id="SkyCrime.epgshare01" site_id="IT1#Sky.Crime.it">Sky Crime</channel>
+  <channel site="epgshare01.online" lang="it" xmltv_id="SkyDocumentaries.epgshare01" site_id="IT1#Sky.Documentaries.it">Sky Documentaries</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkyHistory.epgshare01" site_id="IE1#Sky.History.ie">Sky History</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkyHistory2.epgshare01" site_id="UK1#Sky.History2.uk">Sky History2</channel>
+  <channel site="epgshare01.online" lang="it" xmltv_id="SkyNature.epgshare01" site_id="IT1#Sky.Nature.it">Sky Nature</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkyReplay.epgshare01" site_id="UK1#Sky.Replay.uk">Sky Replay</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkyShowcase.epgshare01" site_id="UK1#Sky.Showcase.uk">Sky Showcase</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="SkySportAustria1HD.epgshare01" site_id="DE1#Sky.Sport.Austria.1.HD.de">Sky Sport Austria 1 HD</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="SkySportAustria2HD.epgshare01" site_id="DE1#Sky.Sport.Austria.2.HD.de">Sky Sport Austria 2 HD</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="SkySportAustria3HD.epgshare01" site_id="DE1#Sky.Sport.Austria.3.HD.de">Sky Sport Austria 3 HD</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkySportsCricket.epgshare01" site_id="IE1#Sky.Sports.Cricket.ie">Sky Sports Cricket</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkySportsF1.epgshare01" site_id="IE1#Sky.Sports.F1.ie">Sky Sports F1</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkySportsFootball.epgshare01" site_id="IE1#Sky.Sports.Football.ie">Sky Sports Football</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkySportsGolf.epgshare01" site_id="IE1#Sky.Sports.Golf.ie">Sky Sports Golf</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkySportsMainEvent.epgshare01" site_id="IE1#Sky.Sports.Main.Event.ie">Sky Sports Main Event</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkySportsMix.epgshare01" site_id="IE1#Sky.Sports.Mix.ie">Sky Sports Mix</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkySportsNFL.epgshare01" site_id="UK1#Sky.Sports.NFL.uk">Sky Sports NFL</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkySportsPremierLeague.epgshare01" site_id="IE1#Sky.Sports.Premier.League.ie">Sky Sports Premier League</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SkyWitness.epgshare01" site_id="IE1#Sky.Witness.ie">Sky Witness</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="SonyAXN.epgshare01" site_id="CH1#Sony.AXN.ch">Sony AXN</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SpectrumSportsnetLakers.epgshare01" site_id="US1#Spectrum.Sportsnet.Lakers.us">Spectrum Sportsnet Lakers</channel>
+  <channel site="epgshare01.online" lang="hu" xmltv_id="Sport2.epgshare01" site_id="HU1#Sport2.hu">Sport2</channel>
+  <channel site="epgshare01.online" lang="he" xmltv_id="Sport54K.epgshare01" site_id="IL1#Sport.5.4K.il">Sport 5 4K</channel>
+  <channel site="epgshare01.online" lang="pt" xmltv_id="SportTVNBA.epgshare01" site_id="PT1#Sport.TV.NBA.pt">Sport TV NBA</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="Sportkanalen.epgshare01" site_id="SE1#Sportkanalen.se">Sportkanalen</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="SportskaTV.epgshare01" site_id="HR1#Sportska.TV.hr">Sportska TV</channel>
+  <channel site="epgshare01.online" lang="ro" xmltv_id="StingrayClassica.epgshare01" site_id="RO1#Stingray.Classica.ro">Stingray Classica</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="StingrayDJAZZ.epgshare01" site_id="PLEX1#plex.tv.Stingray.DJAZZ.plex">Stingray DJAZZ</channel>
+  <channel site="epgshare01.online" lang="nl" xmltv_id="StingrayLiteTV.epgshare01" site_id="NL1#Stingray.Lite.TV.nl">Stingray Lite TV</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="SwarShree.epgshare01" site_id="DISTROTV1#Swar.Shree.distro">Swar Shree</channel>
+  <channel site="epgshare01.online" lang="ar" xmltv_id="SyriaDrama.epgshare01" site_id="EG1#Syria.Drama.eg">Syria Drama</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="TBNAfrica.epgshare01" site_id="TBNPLUS1#TBN.Africa.us">TBN Africa</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="THANTHITV.epgshare01" site_id="IN4#THANTHI.TV.in">THANTHI TV</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="TOONCAST.epgshare01" site_id="UY1#TOONCAST.uy">TOONCAST</channel>
+  <channel site="epgshare01.online" lang="tr" xmltv_id="TRTKurd.epgshare01" site_id="TR1#TRT.Kurdî.tr">TRT Kurdî</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="TV2Lorry.epgshare01" site_id="SE1#TV2.Lorry.se">TV2 Lorry</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="TV3SportDK.epgshare01" site_id="SE1#TV3.Sport.(DK).se">TV3 Sport (DK)</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="TV5MONDEASIE.epgshare01" site_id="HK1#TV5MONDE.ASIE.hk">TV5MONDE ASIE</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="TV5MONDEStyle.epgshare01" site_id="HK1#TV5MONDE.Style.hk">TV5MONDE Style</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="TV5Qubec.epgshare01" site_id="CA1#TV5.Québec.ca">TV5 Québec</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="TVACFTMMontral.epgshare01" site_id="US_LOCALS2#TVA.(CFTM).Montréal.us">TVA (CFTM) Montréal</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="TVASports2.epgshare01" site_id="CA1#TVA.Sports.2.ca">TVA Sports 2</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="TVDukagjini.epgshare01" site_id="CH1#TV.Dukagjini.ch">TV Dukagjini</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="TalkingPictures.epgshare01" site_id="UK1#TalkingPictures.uk">TalkingPictures</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="TamilVision.epgshare01" site_id="CA1#TamilVision.ca">TamilVision</channel>
+  <channel site="epgshare01.online" lang="tr" xmltv_id="TrkmeneliTV.epgshare01" site_id="TR1#Türkmeneli.TV.tr">Türkmeneli TV</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="UFCFightPass.epgshare01" site_id="DUMMY_CHANNELS#UFC.Fight.Pass.Dummy.us">UFC Fight Pass</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="UnivisionTelenovelas.epgshare01" site_id="US1#Univision.Telenovelas.us">Univision Telenovelas</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="VSport.epgshare01" site_id="SE1#V.Sport.se">V Sport</channel>
+  <channel site="epgshare01.online" lang="sv" xmltv_id="VSport1.epgshare01" site_id="SE1#V.Sport.1.se">V Sport 1</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="WWENetwork.epgshare01" site_id="US1#WWE.Network.us">WWE Network</channel>
+  <channel site="epgshare01.online" lang="de" xmltv_id="Yesterday.epgshare01" site_id="CH1#Yesterday.ch">Yesterday</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="YoungHollywood.epgshare01" site_id="DISTROTV1#Young.Hollywood.distro">Young Hollywood</channel>
+  <channel site="epgshare01.online" lang="pt" xmltv_id="ZAPVivaHD.epgshare01" site_id="PT1#ZAP.Viva.HD.pt">ZAP Viva HD</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="ZEEANMOL.epgshare01" site_id="IN4#ZEE.ANMOL.in">ZEE ANMOL</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="ZEEANMOLCINEMA.epgshare01" site_id="IN4#ZEE.ANMOL.CINEMA.in">ZEE ANMOL CINEMA</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="ZEECAFE.epgshare01" site_id="IN4#ZEE.CAFE.in">ZEE CAFE</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="ZOOMOO.epgshare01" site_id="PH1#ZOO.MOO.ph">ZOO MOO</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="ZadrugaLive1.epgshare01" site_id="BA1#Zadruga.Live.1.ba">Zadruga Live 1</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="ZadrugaLive2.epgshare01" site_id="BA1#Zadruga.Live.2.ba">Zadruga Live 2</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="ZadrugaLive3.epgshare01" site_id="BA1#Zadruga.Live.3.ba">Zadruga Live 3</channel>
+  <channel site="epgshare01.online" lang="hr" xmltv_id="ZadrugaLive4.epgshare01" site_id="BA1#Zadruga.Live.4.ba">Zadruga Live 4</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="ZeeTVCanada.epgshare01" site_id="CA1#Zee.TV.Canada.ca">Zee TV Canada</channel>
+  <channel site="epgshare01.online" lang="en" xmltv_id="beINSPORTS6.epgshare01" site_id="HK1#beIN.SPORTS.6.hk">beIN SPORTS 6</channel>
+  <channel site="epgshare01.online" lang="he" xmltv_id="yesMoviesAction.epgshare01" site_id="IL1#yes.Movies.Action.il">yes Movies Action</channel>
+  <channel site="epgshare01.online" lang="he" xmltv_id="yesMoviesComedy.epgshare01" site_id="IL1#yes.Movies.Comedy.il">yes Movies Comedy</channel>
+  <channel site="epgshare01.online" lang="he" xmltv_id="yesMoviesDrama.epgshare01" site_id="IL1#yes.Movies.Drama.il">yes Movies Drama</channel>
+  </channels>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="mts.rs" lang="bs" xmltv_id="RTLKOCKICA.mts" site_id="rtl_kockica">RTL KOCKICA</channel>
+  <channel site="mts.rs" lang="bs" xmltv_id="TVLeskovac.mts" site_id="tv_leskovac">TV Leskovac</channel>
+  <channel site="mts.rs" lang="bs" xmltv_id="TVPodrinje.mts" site_id="tv_podrinje">TV Podrinje</channel>
+  <channel site="mts.rs" lang="bs" xmltv_id="TVSandak.mts" site_id="tv_sandzak">TV Sandžak</channel>
+  </channels>

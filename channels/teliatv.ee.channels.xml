@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="teliatv.ee" lang="ru" xmltv_id="AnimalPlanet.ru@SD" site_id="ru#31">Animal Planet</channel>
+  <channel site="teliatv.ee" lang="en" xmltv_id="BBCEarth.uk@Asia" site_id="en#1264">BBC Earth</channel>
+  <channel site="teliatv.ee" lang="ru" xmltv_id="DiscoveryChannel.ru@SD" site_id="ru#26">Discovery Channel</channel>
+  <channel site="teliatv.ee" lang="ru" xmltv_id="FoxLife.ru@SD" site_id="ru#105">Fox Life</channel>
+  <channel site="teliatv.ee" lang="ru" xmltv_id="History.ru@SD" site_id="ru#251">History Channel</channel>
+  <channel site="teliatv.ee" lang="ru" xmltv_id="Nickelodeon.ru@SD" site_id="ru#58">Nickelodeon</channel>
+  <channel site="teliatv.ee" lang="ru" xmltv_id="TLC.ru@SD" site_id="ru#823">TLC</channel>
+  </channels>

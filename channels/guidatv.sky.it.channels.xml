@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="guidatv.sky.it" lang="it" xmltv_id="LA7d.it@HD" site_id="DTH#319">LA7 HD</channel>
+  <channel site="guidatv.sky.it" lang="it" xmltv_id="SkyCinemaCollection.it@SD" site_id="DTH#9047">Sky Cinema Collection</channel>
+  <channel site="guidatv.sky.it" lang="it" xmltv_id="SkyCinemaDue.it@SD" site_id="DTH#9034">Sky Cinema Due</channel>
+  </channels>

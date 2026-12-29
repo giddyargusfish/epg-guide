@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv2go.t-2.net" lang="sl" xmltv_id="Alsat.mk@SD" site_id="1000219">Alsat Macedoniae</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="B92.rs@SD" site_id="1000207">B92</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="BHT1.ba@SD" site_id="1000182">BHT 1</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="BoomTV.si@SD" site_id="124">Aktual TV</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="Happy.rs@SD" site_id="1000209">Happy TV</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="Kanal5.mk@SD" site_id="1000268">Kanal 5</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="Prva.rs@SD" site_id="1000210">Prva</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="RTS1.rs@SD" site_id="1000211">RTS 1</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="SciFi.rs@SD" site_id="1000614">Sci Fi</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="Sitel.mk@SD" site_id="1000201">TV Sitel</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="TV24.mk@SD" site_id="1000772">24 Vesti</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="TVSA.ba@SD" site_id="1000187">TV Sarajevo</channel>
+  <channel site="tv2go.t-2.net" lang="sl" xmltv_id="TelmaTV.mk@SD" site_id="1000226">Telma TV</channel>
+  </channels>

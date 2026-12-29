@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="digiturk.com.tr" lang="tr" xmltv_id="BBCFIRST.digiturk" site_id="459">BBC FIRST</channel>
+  <channel site="digiturk.com.tr" lang="tr" xmltv_id="beINSPORTS5.digiturk" site_id="506">beIN SPORTS 5</channel>
+  <channel site="digiturk.com.tr" lang="tr" xmltv_id="beINSPORTSMAX1.digiturk" site_id="507">beIN SPORTS MAX 1</channel>
+  <channel site="digiturk.com.tr" lang="tr" xmltv_id="beINSPORTSMAX2.digiturk" site_id="508">beIN SPORTS MAX 2</channel>
+  <channel site="digiturk.com.tr" lang="tr" xmltv_id="YabanTV.tr@SD" site_id="532">YABAN TV</channel>
+  <channel site="digiturk.com.tr" lang="tr" xmltv_id="beINGurme.tr@SD" site_id="407">beIN GURME</channel>
+  <channel site="digiturk.com.tr" lang="tr" xmltv_id="beINIZ.tr@SD" site_id="299">beIN İZ</channel>
+  <channel site="digiturk.com.tr" lang="tr" xmltv_id="beINMoviesStars.tr@SD" site_id="272">beIN MOVIES STARS</channel>
+  </channels>

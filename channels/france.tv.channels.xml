@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="france.tv" lang="fr" xmltv_id="France2.fr" site_id="france-2">France 2</channel>
+  <channel site="france.tv" lang="fr" xmltv_id="France24.fr" site_id="france-24">France 24</channel>
+  <channel site="france.tv" lang="fr" xmltv_id="France3.fr" site_id="france-3">France 3</channel>
+  <channel site="france.tv" lang="fr" xmltv_id="France4.fr" site_id="france-4">France 4</channel>
+  <channel site="france.tv" lang="fr" xmltv_id="France5.fr" site_id="france-5">France 5</channel>
+  <channel site="france.tv" lang="fr" xmltv_id="FranceInfo.fr" site_id="franceinfo">Franceinfo</channel>
+  </channels>

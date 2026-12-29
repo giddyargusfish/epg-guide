@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="pickx.be" lang="fr" xmltv_id="13emeRue.fr@HD" site_id="UID2054">13è Rue HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="AB3.be@HD" site_id="UID0084">AB3 HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="ABXplore.be@HD" site_id="UID0231">ABXPLO HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="ATV.be@HD" site_id="UID2322">ATV HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Action.fr@HD" site_id="UID2055">Action HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="AlAoula.ma@HD" site_id="UID2474">Al Aoula HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="AnimalPlanet.nl@HD" site_id="UID0246">Animal Pl HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Animaux.fr@HD" site_id="UID2487">Animaux HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Automotolachaine.fr@HD" site_id="UID2476">AUTOMOTO HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="BX1.be@HD" site_id="UID2327">bx1 HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Boomerang.fr@HD" site_id="UID2359">Boom F HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="CanalJ.fr@HD" site_id="UID2469">Canal J HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="ComedyCentral.nl@HD" site_id="UID2376">Comedy Central N HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="DAZNProLeague1.uk@France" site_id="UID2131">DAZN Pro League 1 F</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="DAZNProLeague2.uk@France" site_id="UID2183">DAZN Pro League 2 F</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="DAZNProLeague3.uk@France" site_id="UID2187">DAZN Pro League 3 F</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="DiscoveryChannel.fr@HD" site_id="UID0091">Disc HD F</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="DiscoveryChannel.nl@HD" site_id="UID50199">Disc HD N</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="DisneyChannel.fr@HD" site_id="UID2042">Disn Ch HD F</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="DisneyChannel.nl@HD" site_id="UID2043">Disn Ch HD N</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="DisneyJr.fr@HD" site_id="UID2367">Disney Jr. F HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="E.fr@HD" site_id="UID2040">E! HD F</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="EEurope.nl@HD" site_id="UID2041">E! HD N</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="EclipsTV.be@SD" site_id="UID0211">Eclips</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Gulli.fr@HD" site_id="UID2060">Gulli HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="HGTV.be@SD" site_id="UID2552">HGTV</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="HistoireTV.fr@HD" site_id="UID2369">Histoire HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="History.nl@HD" site_id="UID2370">History HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="LCI.fr@HD" site_id="UID2377">LCI HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="LN24.be@SD" site_id="UID0311">LN24</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="LaTrois.be@HD" site_id="UID50334">La Trois HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="LaUne.be@HD" site_id="UID50323">La Une HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="MTV.nl@HD" site_id="UID2472">MTV N HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="MTVHits.fr@HD" site_id="UID2473">MTV Hits HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Mangas.fr@HD" site_id="UID2378">Mangas HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Matele.be@HD" site_id="UID2331">MaTélé HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Melody.fr@HD" site_id="UID2471">Melody.tv HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="MentTV.be@HD" site_id="UID2349">Ment TV HD</channel>
+  <channel site="pickx.be" lang="en" xmltv_id="Motorvision.de@HD" site_id="UID2067">Motorvision+ HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="NPO1.nl@HD" site_id="UID0256">NPO 1 HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="NPO2.nl@HD" site_id="UID0257">NPO 2 HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="NPO3.nl@HD" site_id="UID0258">NPO 3 HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="NationalGeographic.fr@HD" site_id="UID50203">NGC HD F</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="NationalGeographicWild.nl@SD" site_id="UID0023">NGC Wild N</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="NickJr.nl@SD" site_id="UID50153">nick jr N</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="Nickelodeon.nl@HD" site_id="UID0135">nick N HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="Nicktoons.nl@SD" site_id="UID50165">nick Toons</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="Njam.be@HD" site_id="UID0232">Njam! HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Notele.be@HD" site_id="UID2332">No Télé HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="OUTtv.nl@SD" site_id="UID0307">OUT tv</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="Play4.be@HD" site_id="UID2120">Play4 HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="Play5.be@HD" site_id="UID2121">Play5 HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="Play6.be@HD" site_id="UID0147">Play6 HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="Play7.be@HD" site_id="UID2293">Play7 HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="RFMTV.fr@HD" site_id="UID2478">RFM TV HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="RTLClub.be@HD" site_id="UID50209">RTL club HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="RTLPlug.be@HD" site_id="UID0106">RTL plug HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="RTLTVI.be@HD" site_id="UID0102">RTL tvi HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Syfy.fr@HD" site_id="UID2053">SyFy HD F</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="TCMCinema.fr@HD" site_id="UID2052">TCM Cinéma HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="TF1.fr@HD" site_id="UID50190">TF1 HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="TLC.nl@SD" site_id="UID2173">TLC</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="TMC.fr@HD" site_id="UID2276">TMC HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="TVBreizh.fr@HD" site_id="UID2051">TV Breizh HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="TVLux.be@HD" site_id="UID2344">TV Lux HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="TVOost.be@HD" site_id="UID2345">TV Oost HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="TiJi.fr@HD" site_id="UID2467">Tiji HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Tipik.be@HD" site_id="UID0047">TIPIK HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Trek.fr@HD" site_id="UID2179">TREK HD</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="UshuaiaTV.fr@HD" site_id="UID50197">Ushuaïa HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VTM.be@HD" site_id="UID50297">VTM HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VTM2.be@HD" site_id="UID0039">VTM 2 HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VTM3.be@HD" site_id="UID0155">VTM 3 HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VTM4.be@HD" site_id="UID2073">VTM 4 HD</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VTMGold.be@SD" site_id="UID0313">VTM Gold</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="arte.fr@HD" site_id="UID0239">arte HD</channel>
+  </channels>

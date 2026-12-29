@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="cosmotetv.gr" lang="el" xmltv_id="AsharqNews.cosmotetv" site_id="asharq">Asharq News</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTECinema1HD.cosmotetv" site_id="cinema1hd">COSMOTE Cinema 1 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTECinema2HD.cosmotetv" site_id="cinema2hd">COSMOTE Cinema 2 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTECinema3HD.cosmotetv" site_id="cinema3">COSMOTE Cinema 3 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTESport1HD.cosmotetv" site_id="sport1hd">COSMOTE Sport 1 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTESport2HD.cosmotetv" site_id="sport2hd">COSMOTE Sport 2 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTESport3HD.cosmotetv" site_id="sport3hd">COSMOTE Sport 3 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTESport4HD.cosmotetv" site_id="sport4hd">COSMOTE Sport 4 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTESport5HD.cosmotetv" site_id="sport5hd">COSMOTE Sport 5 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTESport7HD.cosmotetv" site_id="sport7hd">COSMOTE Sport 7 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="COSMOTESport8HD.cosmotetv" site_id="sport8hd">COSMOTE Sport 8 HD</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="MTVEurope.cosmotetv" site_id="mtveurope">MTV Europe</channel>
+  <channel site="cosmotetv.gr" lang="el" xmltv_id="OPENBEYOND.cosmotetv" site_id="openbeyondhd">OPEN BEYOND</channel>
+  </channels>

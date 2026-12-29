@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tvpassport.com" lang="en" xmltv_id="ABCNewsLive.us@SD" site_id="abc-news-live/36224">ABC News Live</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ABCSpark.ca@SD" site_id="abc-spark-hd/10282">ABC Spark HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="AmericanHeroesChannel.us@SD" site_id="american-heroes-channel/2035">American Heroes Channel</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="AnimalPlanet.ca@HD" site_id="animal-planet-canada-hd/10044">CTV Wild Canada HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="BBCAmerica.us@East" site_id="bbc-america--east-hd/11121">BBC America - East HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="BET.us@East" site_id="bet--eastern-feed/323">BET - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="BETJams.us@SD" site_id="bet-jams/2113">BET Jams</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="BETSoul.us@SD" site_id="bet-soul/3229">BET Soul</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="BigTenNetwork.us@SD" site_id="big-ten-network-hd/4500">Big Ten Network HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Boomerang.us@SD" site_id="boomerang-hd/16413">Boomerang HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Bravo.us@East" site_id="bravo-usa--eastern-feed/646">Bravo USA - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBCNewsNetwork.ca@SD" site_id="cbc-news-network/74">CBC News Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBETDT.ca@SD" site_id="cbc-cbet-windsor-on/132">CBC (CBET) Windsor, ON</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBHTDT.ca@SD" site_id="cbc-cbht-halifax-ns/121">CBC (CBHT) Halifax, NS</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBLTDT.ca@SD" site_id="cbc-cblt-toronto-on/34">CBC (CBLT) Toronto, ON</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBMTDT.ca@SD" site_id="cbc-cbmt-montreal-qc/107">CBC (CBMT) Montreal, QC</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBOTDT.ca@SD" site_id="cbc-cbot-ottawa-on/49">CBC (CBOT) Ottawa, ON</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBRTDT.ca@SD" site_id="cbc-cbrt-calgary-ab/147">CBC (CBRT) Calgary, AB</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBS.us@East" site_id="cbs--eastern/1225">CBS - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBSSportsNetworkUSA.us@SD" site_id="cbs-sports-network-usa-hd/6985">CBS Sports Network USA HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBUTDT.ca@SD" site_id="cbc-cbut-vancouver-bc/180">CBC (CBUT) Vancouver, BC</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBWTDT.ca@SD" site_id="cbc-cbwt-winnipeg-mb/110">CBC (CBWT) Winnipeg, MB</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBXTDT.ca@SD" site_id="cbc-cbxt-edmonton-ab/146">CBC (CBXT) Edmonton, AB</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CHCHDT.ca@SD" site_id="chch-hamilton-on/43">CHCH Hamilton, ON</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CMT.ca@SD" site_id="cmt-canada/120">CMT Canada</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CMT.us@East" site_id="cmt-us--eastern-feed-hd/6344">CMT US - Eastern Feed HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CNBC.us@SD" site_id="cnbc-usa-hd/6119">CNBC USA HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CNN.us@SD" site_id="cnn/70">CNN</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CP24.ca@SD" site_id="cp24-cablepulse-24/321">CP24 (CablePulse 24)</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CTVNewsChannel.ca@SD" site_id="ctv-news-channel/416">CTV News Channel</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CanalD.ca@SD" site_id="canal-d/108">Canal D</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CartoonNetwork.us@East" site_id="cartoon-network-usa--eastern-feed/661">Cartoon Network USA - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Casa.ca@SD" site_id="casa/5484">CASA</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CinemaxAction.us@East" site_id="actionmax--eastern/1377">Cinemax Action - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Comet.us@SD" site_id="comet-tv/16811">Comet TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CookingChannel.us@SD" site_id="the-cooking-channel-hd/8113">The Cooking Channel HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CottageLife.ca@SD" site_id="cottage-life/455">Cottage Life</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CourtTV.us@SD" site_id="court-tv-network/33650">Court TV Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Crave4.ca@SD" site_id="crave4/320">Crave4</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DTour.ca@SD" site_id="dtour/11143">DTOUR</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DejaView.ca@SD" site_id="deja-view/448">Deja View</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DiscoveryChannel.ca@SD" site_id="discovery-channel-can/16">USA Network (CAN)</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DiscoveryFamily.us@SD" site_id="discovery-family-channel-hd/8518">Discovery Family Channel HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DiscoveryLife.us@SD" site_id="discovery-life-channel-hd/16423">Discovery Life Channel HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DiscoveryScience.ca@SD" site_id="discovery-science-canada/1188">CTV Nature Canada</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DisneyChannel.ca@East" site_id="disney-channel-canada--east/16682">Disney Channel Canada - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DisneyChannel.us@East" site_id="disney--eastern-feed/595">Disney - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DisneyJunior.ca@SD" site_id="disney-junior-canada-hd/17225">Disney Junior Canada HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DisneyJunior.us@East" site_id="disney-junior-usa--east/6867">Disney Junior USA - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DisneyXD.ca@SD" site_id="disney-xd-canada-hd/17173">Disney XD Canada HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DisneyXD.us@East" site_id="disney-xd-usa--eastern-feed/1053">Disney XD USA - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DocumentaryChannel.ca@SD" site_id="documentary-channel-canada/462">Documentary Channel (Canada)</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="E.ca@SD" site_id="e-canada/295">E! Canada</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ESPN.us@SD" site_id="espn-hd/3036">ESPN HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ESPN2.us@SD" site_id="espn2-hd/3379">ESPN2 HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ESPNU.us@SD" site_id="espn-u/3331">ESPN U</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ESPNews.us@SD" site_id="espn-news-hd/6246">ESPN News HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FX.ca@SD" site_id="fx-networks-canada/10026">FX Networks Canada</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FX.us@East" site_id="fx-networks-east-coast-hd/6111">FX Networks East Coast HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FXMovieChannel.us@SD" site_id="fx-movie-channel-hd/8463">FX Movie Channel HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FXX.ca@SD" site_id="fxx-canada/13400">FXX Canada</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FXX.us@East" site_id="fxx-usa--eastern/1952">FXX USA - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FYI.us@East" site_id="fyi-usa--eastern/1971">FYI USA - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FamilyJr.ca@SD" site_id="family-jr/5330">Family Jr.</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FoodNetwork.ca@SD" site_id="food-network-canada-dv/8388">Flavour Network DV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FoxSoccerPlus.us@SD" site_id="fox-soccer-plus-hd/11551">FOX Soccer Plus HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FoxSportsRacing.us@SD" site_id="fox-sports-racing/192">Fox Sports Racing</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FoxWeather.us@SD" site_id="fox-weather/37620">Fox Weather</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Freeform.us@East" site_id="freeform--east-feed/1011">Freeform - East Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fuse.us@East" site_id="fuse-tv--eastern-feed/1486">FUSE TV - Eastern feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Grit.us@SD" site_id="grit-network/14377">Grit Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="HBOComedy.us@East" site_id="hbo-comedy--east/629">HBO Comedy - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="HBOZone.us@East" site_id="hbo-zone--east/630">HBO Movies - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="HGTV.ca@SD" site_id="hgtv-canada/167">Home Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="HLN.us@SD" site_id="hln-hd/6994">HLN HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="HSN.us@East" site_id="hsn--home-shopping-network/14985">HSN - Home Shopping Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="HallmarkChannel.us@East" site_id="hallmark--eastern-feed/1052">Hallmark - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="History.ca@SD" site_id="history-canada-east/164">History Canada East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="IFC.us@East" site_id="independent-film-channel-us-hd/6215">Independent Film Channel US HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="IciARTV.ca@SD" site_id="artv/459">ARTV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="KWABDT1.us@SD" site_id="nbc-kwab-newswest-9-big-spring-tx/5139">NBC (KWAB)</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="LawCrime.us@SD" site_id="law--crime-network/32823">Law &amp; Crime Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Lifetime.ca@SD" site_id="lifetime-tv--canada-hd/11044">Lifetime TV - Canada HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Logo.us@East" site_id="logo--east/2091">LOGO - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="MLBNetwork.us@SD" site_id="mlb-network-hd/6218">MLB Network HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="MSG.us@SD" site_id="msg-madison-square-gardens-hd/4695">MSG (Madison Square Gardens) HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="MSG2.us@SD" site_id="msg-2-hd/31491">MSG 2 HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="MSNBC.us@SD" site_id="msnbc-usa-hd/6995">MS NOW HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="MTV.us@East" site_id="mtv-usa--eastern-feed/656">MTV USA - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="MTV2.us@East" site_id="mtv-2--east/1515">MTV 2 - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Makeful.ca@SD" site_id="makeful/2466">Makeful</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="MovieTime.ca@SD" site_id="movietime/464">MovieTime</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Much.ca@SD" site_id="much-music/73">Much Music</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBATV.us@SD" site_id="nba-tv-usa-hd/5645">NBA TV USA HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBATVCanada.ca@SD" site_id="nba-tv-canada-tv-hd/3615">NBA TV Canada TV HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NFLNetwork.us@SD" site_id="nfl-network/3349">NFL Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NHLNetwork.us@SD" site_id="nhl-network-usa/14156">NHL Network USA</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NationalGeographic.ca@SD" site_id="national-geographic-canada-hd/4162">National Geographic Canada HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NationalGeographic.us@East" site_id="national-geographic-us--eastern/657">National Geographic US - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NationalGeographicWild.ca@SD" site_id="national-geographic-wild-canada-hd/11012">National Geographic Wild Canada HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NationalGeographicWild.us@East" site_id="national-geographic-wild-hd/9579">National Geographic Wild HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NickJr.us@East" site_id="nick-jr--east/1969">Nick Jr. - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Nickelodeon.us@East" site_id="nickelodeon-usa--east-feed-hd/6342">Nickelodeon USA - East Feed HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="OUTtv.ca@SD" site_id="outtv/2729">OUTtv</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="OWN.us@East" site_id="oprah-winfrey-network-usa-eastern/1159">Oprah Winfrey Network USA Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="OneAmericaNewsNetwork.us@SD" site_id="one-america-news-network/12614">One America News Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="OutdoorChannel.us@HD" site_id="outdoor-channel-us-hd/4638">Outdoor Channel US HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Oxygen.us@East" site_id="oxygen--eastern-feed/659">Oxygen True Crime - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="PBSKids.us@SD" site_id="pbs-kids-247/31867">PBS KIDS 24/7</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Pop.us@East" site_id="pop--east/10165">POP - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="QVC.us@SD" site_id="qvc/14683">QVC</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Reelz.us@SD" site_id="reelzchannel/4175">ReelzChannel</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Revolt.us@SD" site_id="revolt-tv/11301">Revolt TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SECNetwork.us@SD" site_id="sec-network-hd/13712">SEC Network HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Showcase.ca@SD" site_id="showcase-canada/62">Showcase Canada</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Showtime2.us@East" site_id="showtime-2--eastern/1387">Showtime 2 - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ShowtimeExtreme.us@East" site_id="showtime-extreme--eastern/1615">Showtime Extreme - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ShowtimeFamilyZone.us@East" site_id="showtime-family-zone--eastern/1956">Showtime Family Zone - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ShowtimeNext.us@East" site_id="showtime-next--eastern/2272">Showtime Next - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ShowtimeWomen.us@East" site_id="showtime-women--eastern/2273">Showtime Women - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SilverScreenClassics.ca@SD" site_id="silver-screen-classics/2115">Silver Screen Classics</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Slice.ca@SD" site_id="slice/60">Slice</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SmithsonianChannel.ca@SD" site_id="smithsonian-channel-canada/3909">Smithsonian Channel Canada</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Sportsnet.ca@Ontario" site_id="sportsnet-ontario/254">Sportsnet (Ontario)</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Sportsnet360.ca@SD" site_id="sportsnet-360/336">Sportsnet 360</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SportsnetOne.ca@SD" site_id="sportsnet-one/8249">Sportsnet One</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SportsnetWorld.ca@SD" site_id="sportsnet-world/4442">Sportsnet World</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Starz.us@East" site_id="starz--eastern/583">Starz - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzComedy.us@East" site_id="starz-comedy--eastern/4223">Starz Comedy - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzEdge.us@East" site_id="starz-edge--eastern/2120">Starz Edge - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzEncore.us@East" site_id="starz-encore--eastern/667">Starz Encore - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzEncoreAction.us@East" site_id="starz-encore-action--eastern/2078">Starz Encore Action - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzEncoreBlack.us@East" site_id="starz-encore-black--eastern/4206">Starz Encore Black - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzEncoreFamily.us@East" site_id="starz-encore-family--eastern/2128">Starz Encore Family - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzEncoreSuspense.us@East" site_id="starz-encore-suspense--eastern/1958">Starz Encore Suspense - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzEncoreWesterns.us@East" site_id="starz-encore-westerns--eastern/1959">Starz Encore Westerns - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzInBlack.us@East" site_id="starz-in-black--eastern/1957">Starz In Black - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzKidsFamily.us@East" site_id="starz-kids--family--eastern/1194">Starz Kids &amp; Family - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SundanceTV.us@East" site_id="sundancetv-usa--east/1848">SundanceTV USA - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SuperEcran1.ca@SD" site_id="super-ecran/57">Super Ecran</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SuperEcran2.ca@SD" site_id="super-ecran-2/362">Super Ecran 2</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SuperEcran3.ca@SD" site_id="super-ecran-3/410">Super Ecran 3</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SuperEcran4.ca@SD" site_id="super-ecran-4/411">Super Ecran 4</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Syfy.us@East" site_id="syfy--eastern-feed/596">Syfy - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TBN.us@East" site_id="tbn--trinity-broadcasting-network--east/1119">TBN - Trinity Broadcasting Network - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TBS.us@East" site_id="tbs--east-hd/6090">TBS - East HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TCM.ca@SD" site_id="turner-classic-movies-canada/2847">Turner Classic Movies Canada</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TCM.us@East" site_id="turner-classic-movies-usa/176">Turner Classic Movies USA</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TNT.us@East" site_id="tnt--eastern-feed/347">TNT - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TSN1.ca@SD" site_id="tsn1/11">TSN1</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TSN2.ca@SD" site_id="tsn2/4294">TSN2</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TSN3.ca@SD" site_id="tsn3/13719">TSN3</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TSN4.ca@SD" site_id="tsn4/279">TSN4</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TSN5.ca@SD" site_id="tsn5/278">TSN5</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TVLand.us@East" site_id="tv-land--eastern-hd/8815">TV Land - Eastern HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TVOne.us@SD" site_id="tv-one/2287">TV One</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Telemundo.us@East" site_id="telemundo--eastern-feed/1521">Telemundo - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TennisChannel.us@SD" site_id="the-tennis-channel-hd/7051">The Tennis Channel HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TheWeatherChannel.us@SD" site_id="the-weather-channel-hd/5599">The Weather Channel HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TheWeatherNetwork.ca@SD" site_id="weather-network-dv/3959">Weather Network DV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TreehouseTV.ca@SD" site_id="treehouse/163">Treehouse</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="5Kanal.tvpassport" site_id="5-kanal/31981">5 Kanal</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="BallySportsSun.tvpassport" site_id="bally-sports-sun/4816">Bally Sports Sun</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Detskiy.tvpassport" site_id="detskiy/13658">Detskiy</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="HBOPlusLatin.tvpassport" site_id="hbo-plus-latin/9963">HBO Plus Latin</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="MeteoMediaMontreal.tvpassport" site_id="meteo-media-montreal/5942">Meteo-Media Montreal</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBCSportsNorthWest.tvpassport" site_id="nbc-sports-northwest/4747">NBC Sports NorthWest</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="RTArabic.tvpassport" site_id="rt-arabic/19887">RT Arabic</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TrinityTV.tvpassport" site_id="trinity-tv/37130">Trinity TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Univision.us@East" site_id="univision--eastern-feed-hd/8136">Univision - Eastern Feed HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="UpTV.us@SD" site_id="up/5911">UP</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="VH1.us@East" site_id="vh1--eastern-feed/663">VH1 - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="WWSB401.us@HD" site_id="abc-wwsb-sarsota-fl-hd/5720">ABC (WWSB) Sarsota, FL HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="WeTV.us@East" site_id="we-womens-entertainment--eastern/664">WE (Women's Entertainment) - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="WeatherNation.us@SD" site_id="weathernation/13501">WeatherNation</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="WildTV.ca@SD" site_id="wild-tv/2976">Wild TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="YesNetwork.us@SD" site_id="yes-network/1953">YES Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="addikTV.ca@SD" site_id="addik-tv/2033">Addik TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="beINSportsUSA.us@SD" site_id="bein-sport-usa-hd/10854">beIN Sport USA HD</channel>
+  </channels>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneChannelIslands.tv24" site_id="bbc-one-channel-islands">BBC One Channel Islands</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneEast.tv24" site_id="bbc-one-east">BBC One East</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneEastMidlandsHD.tv24" site_id="bbc-one-east-midlands-hd">BBC One East Midlands HD</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneLondon.tv24" site_id="bbc-oneondon-l">BBC One London</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneNorthWestHD.tv24" site_id="bbc-one-north-west-hd">BBC One North West HD</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneOxfordHD.tv24" site_id="bbc-one-oxford-hd-vm">BBC One Oxford HD</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneScotland.tv24" site_id="bbc-one-scotland">BBC One Scotland</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneSouthEastHD.tv24" site_id="bbc-one-south-east-hd">BBC One South East HD</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneSouthWestHD.tv24" site_id="bbc-one-south-west-hd">BBC One South West HD</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCOneWales.tv24" site_id="bbc-one-wales">BBC One Wales</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCScotland.tv24" site_id="bbc-scotland">BBC Scotland</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BBCTwoWales.tv24" site_id="bbc-two-wales">BBC Two Wales</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="BoxNation.tv24" site_id="box-nation">Box Nation</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="Clubland.tv24" site_id="clubland">Clubland</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="CrimeInvestigationNetwork.tv24" site_id="crime-investigation-network">Crime &amp; Investigation Network</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="DiscoveryHistory1.tv24" site_id="discovery-history-1">Discovery History +1</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="FoodNetwork1.tv24" site_id="food-network-1">Food Network +1</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="GEOEntertainment.tv24" site_id="geo-entertainment">GEO Entertainment</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="IranInternationalHD.tv24" site_id="iran-international-hd">Iran International HD</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="SkyCinemaAnimation.tv24" site_id="sky-cinema-animation">Sky Cinema Animation</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="SkyCinemaThriller.tv24" site_id="sky-cinema-thriller">Sky Cinema Thriller</channel>
+  <channel site="tv24.co.uk" lang="en" xmltv_id="TNTSports5.tv24" site_id="bt-sport-extra-1">TNT Sports 5</channel>
+  </channels>

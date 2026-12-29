@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="gatotv.com" lang="es" xmltv_id="AMCBreak.es@SD" site_id="amc_break">Canal AMC Break</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="AXN.es@SD" site_id="axn_espana">Canal AXN (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="AccionporMovistarPlusPlus.es@SD" site_id="m_accion">Canal M+ Acción</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="BeMad.es@SD" site_id="be_mad">Canal Be Mad</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="COSMO.es@SD" site_id="cosmopolitan_espana">Canal Cosmopolitan (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Calle13Universal.es@SD" site_id="calle_13">Canal Calle 13</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Canal11.cr@SD" site_id="11_de_costa_rica">Canal 11 de Costa Rica</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Canal2.ni@SD" site_id="2_de_nicaragua_televicentro">Canal 2 de Nicaragua (Televicentro)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="CanalCocina.es@SD" site_id="canal_cocina">Canal Cocina</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Cinecanal.us@Mexico" site_id="cinecanal_mexico">Canal Cinecanal (México)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Clan.es@SD" site_id="clan_tve">Canal Clan TVE</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="ComediaporMovistarPlusPlus.es@SD" site_id="movistar_comedia">Canal Movistar Comedia</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="ComedyCentral.es@SD" site_id="comedy_central_espana">Canal Comedy Central (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="DiscoveryChannel.es@SD" site_id="discovery_channel_espana">Canal Discovery Channel (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="DisneyJunior.es@SD" site_id="disney_junior_espana">Canal Disney Junior (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Divinity.es@SD" site_id="divinity">Canal Divinity</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Energy.es@SD" site_id="energy">Canal Energy</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="FX.mx@SD" site_id="fx_mexico">Canal FX (México)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="GoldenPlus.mx@SD" site_id="golden_plus">Canal Golden Plus</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Historia.es@SD" site_id="historia_espana">Canal Historia (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="History.mx@SD" site_id="history_mexico">Canal History (México)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="IberaliaTV.es@SD" site_id="iberalia_tv">Canal Iberalia TV</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="La1.es@SD" site_id="la_1">Canal La 1</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="La2.es@SD" site_id="la_2">Canal La 2</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="LaLigaTVporMovistarPlusPlus.es@SD" site_id="movistar_laliga">Canal Movistar LaLiga</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="LaSexta.es@SD" site_id="la_sexta">Canal La Sexta</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="MTV.es@SD" site_id="mtv_espana">Canal MTV (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Mega.es@SD" site_id="mega_espana">Canal Mega (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="MultimediosPlus.mx@SD" site_id="multimedios_plus">Canal Multimedios Plus</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="NTN24.co@SD" site_id="ntn24_nuestra_tele_noticias">Canal NTN24 (Nuestra Tele Noticias 24 Horas)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="NationalGeographic.es@SD" site_id="national_geographic_espana">Canal National Geographic (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Neox.es@SD" site_id="neox">Canal Neox</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="NickJr.es@SD" site_id="nick_junior_espana">Canal Nick Jr. (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Nickelodeon.es@SD" site_id="nickelodeon_espana">Canal Nickelodeon (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Nova.es@SD" site_id="nova">Canal Nova</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Odisea.es@SD" site_id="odisea">Canal Odisea</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="SonyChannel.mx@SD" site_id="sony_mexico">Canal Sony (México)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="SundanceTV.es@SD" site_id="sundance_tv_espana">Canal Sundance TV (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Syfy.es@SD" site_id="syfy_espana">Canal Syfy (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="TCM.es@SD" site_id="tcm_espana">Canal TCM (España)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Telecaribe.co@SD" site_id="telecaribe">Canal Telecaribe</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Telecinco.es@SD" site_id="telecinco">Canal Telecinco</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Telepacifico.co@SD" site_id="telepacifico">Canal Telepacífico</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="VamosporMovistarPlusPlus.es@SD" site_id="_vamos">Canal #Vamos</channel>
+  </channels>

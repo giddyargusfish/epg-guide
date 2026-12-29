@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="i.mjh.nz" lang="en" xmltv_id="10.au@Adelaide" site_id="au/Adelaide/epg#mjh-10-sa">10</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="10Bold.au@Adelaide" site_id="au/Adelaide/epg#mjh-10bold-sa">10 Drama</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="10Peach.au@Adelaide" site_id="au/Adelaide/epg#mjh-10peach-sa">10 Comedy</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="7flix.au@Adelaide" site_id="au/Adelaide/epg#mjh-7flix-ade">7flix</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="7mate.au@Adelaide" site_id="au/Adelaide/epg#mjh-7mate-ade">7mate</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="7two.au@Adelaide" site_id="au/Adelaide/epg#mjh-7two-ade">7two</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="9Gem.au@Adelaide" site_id="au/Adelaide/epg#mjh-gem-sa">9Gem</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="9Go.au@Adelaide" site_id="au/Adelaide/epg#mjh-go-sa">9Go!</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="9Life.au@Adelaide" site_id="au/Adelaide/epg#mjh-life-sa">9Life</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ABCKids.au@Adelaide" site_id="au/Adelaide/epg#mjh-abc-kids">ABC Kids</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="AmericaTeVe.pr@SD" site_id="Roku/all#0e9a0d968d225a3eb93784404f7edadf">AmericaTeve</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="AnimalPlanet.au@SD" site_id="SkyGo/epg#sky.76">Animal Planet</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="AusbizTV.au@SD" site_id="Flash/epg#ausbiz">Ausbiz</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="AzCorazon.mx@SD" site_id="Plex/us#5e20b730f2f8d5003d739db7-64694d52f73356567a64ce8c">Corazón</channel>
+  <channel site="i.mjh.nz" lang="pt" xmltv_id="BabyFirst.us@Brazil" site_id="PlutoTV/br#5f4fb4cf605ddf000748e16f">Babyfirst</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="CBSNews247.us@SD" site_id="Roku/all#70881c73b6275623ace6c5c3603a339c">CBS News 24/7</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="CNA.sg@SD" site_id="Flash/epg#channel-news-asia">CNA</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Channel7.au@Adelaide" site_id="au/Adelaide/epg#mjh-seven-ade">Seven</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Channel9.au@Adelaide" site_id="au/Adelaide/epg#mjh-channel-9-sa">Channel 9</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Clarity4K.us@SD" site_id="SamsungTVPlus/us#USBA3800005NI">Clarity 4K</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ESPN.au@SD" site_id="SkySportNow/epg#346">ESPN</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ESPN2.au@SD" site_id="SkySportNow/epg#349">ESPN 2</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="FoxCricket.au@SD" site_id="Foxtel/epg#FS1">FOX CRICKET</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="FoxSports503.au@SD" site_id="Foxtel/epg#FS3">Fox Sports 503</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="FoxSports505.au@SD" site_id="Foxtel/epg#FSP">Fox Sports 505</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="FoxSports506.au@SD" site_id="Foxtel/epg#SPS">Fox Sports 506</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="FoxSportsNews.au@SD" site_id="Foxtel/epg#FSN">FOX SPORTS NEWS</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="FuboSportsNetwork.us@SD" site_id="SamsungTVPlus/us#USAJ2200023Z0">fubo Sports Network</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GustoTV.ca@SD" site_id="Plex/au#697140a85d851f5e69414688-5f8746eabd529300418246d9">GUSTOTV</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="History.au@SD" site_id="SkyGo/epg#sky.73">Real History</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="InvestigationDiscovery.au@SD" site_id="SkyGo/epg#sky.18">ID</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Loupe4K.us@SD" site_id="SamsungTVPlus/us#USBB1000002TK">Loupe 4K</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="MTVHits.au@SD" site_id="Foxtel/epg#TMF">Trending</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="MilenioTelevision.mx@SD" site_id="Plex/es#643054b1fc3be59477853717-65b16e7b115f5ad5450cfdac">Milenio Television</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="NBCSportsNOW.us@SD" site_id="Roku/all#a90a91570ce0536cbb22b591ad7e0da2">NBC Sports NOW</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="NickJr.au@SD" site_id="au/Brisbane/epg#mjh-10-nick-jr">Nick Jr Club</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="OutsideTV.us@SD" site_id="Roku/all#7bdac47dd6dd5204b00b1d0e4cbc9684">Outside TV</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Racingcom.au@SD" site_id="Foxtel/epg#RTV">RACING.COM</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="SkyArts.nz@SD" site_id="SkyGo/epg#sky.20">Sky Arts</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="SkyRacing1.au@SD" site_id="Foxtel/epg#SRA">Sky Racing 1</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="SkyRacing2.au@SD" site_id="Foxtel/epg#SR2">Sky Racing 2</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="SportsGrid.us@SD" site_id="SamsungTVPlus/us#USBA300031OT">SportsGrid</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="TV5MondeInfo.fr@SD" site_id="Plex/gb#64305451fc3be5947773c339-68a799722895f21006e758e4">TV5MONDE Info</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Tastemade.us@Australia" site_id="Plex/au#697140a85d851f5e69414688-65cd52e626388de8e0b08273">Tastemade</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GlobalNewsCalgary.i" site_id="PlutoTV/ca#62cbf23dcfb48300077f8348">Global News Calgary</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GlobalNewsEdmonton.i" site_id="PlutoTV/ca#62cbf2de1fba5f0007e47d9c">Global News Edmonton</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GlobalNewsKingston.i" site_id="PlutoTV/ca#62cbf4964446e2000742073e">Global News Kingston</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GlobalNewsMontreal.i" site_id="PlutoTV/ca#62cbfbd6ad95670007f567af">Global News Montreal</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GlobalNewsPeterborough.i" site_id="PlutoTV/ca#62cbfcd8c2db990007861e43">Global News Peterborough</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GlobalNewsRegina.i" site_id="PlutoTV/ca#62cbff53ca8f2200080253b5">Global News Regina</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GlobalNewsSaskatoon.i" site_id="PlutoTV/ca#62cc00359cb58900088dc840">Global News Saskatoon</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GlobalNewsToronto.i" site_id="PlutoTV/ca#62cc00b3b821cf00070f82c3">Global News Toronto</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GlobalNewsWinnipeg.i" site_id="PlutoTV/ca#62cc0120880c890007191016">Global News Winnipeg</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Racing240.i" site_id="DStv/za#240.dstv_com">Racing 240</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="TRACESportStars.i" site_id="SamsungTVPlus/in#IN8000085E">TRACE Sport Stars</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="TinyPOP.i" site_id="SamsungTVPlus/gb#GBBD3200003T6">Tiny POP</channel>
+  <channel site="i.mjh.nz" lang="de" xmltv_id="Xplore.i" site_id="SamsungTVPlus/at#ATAJ0500428A">Xplore</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="UniversalTV.au@SD" site_id="Foxtel/epg#HAL">Universal TV</channel>
+  </channels>

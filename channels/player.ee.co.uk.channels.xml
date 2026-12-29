@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="player.ee.co.uk" lang="en" xmltv_id="GREATMovies.player" site_id="dvb://233a..3ce0">GREAT! Movies</channel>
+  <channel site="player.ee.co.uk" lang="en" xmltv_id="SkyCinemaGreats.player" site_id="http://bds.tv/services/BT_727785_1815_SD">Sky Cinema Greats</channel>
+  <channel site="player.ee.co.uk" lang="en" xmltv_id="SkySportsBoxOfficeHD.player" site_id="http://bds.tv/services/BT_769095">Sky Sports Box Office HD</channel>
+  </channels>

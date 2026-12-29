@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="novasports.gr" lang="el" xmltv_id="Novasports1.gr@HD" site_id="Novasports1HD">Novasports1HD</channel>
+  <channel site="novasports.gr" lang="el" xmltv_id="Novasports2.gr@HD" site_id="Novasports2HD">Novasports2HD</channel>
+  <channel site="novasports.gr" lang="el" xmltv_id="Novasports3.gr@HD" site_id="Novasports3HD">Novasports3HD</channel>
+  <channel site="novasports.gr" lang="el" xmltv_id="Novasports4.gr@HD" site_id="Novasports4HD">Novasports4HD</channel>
+  <channel site="novasports.gr" lang="el" xmltv_id="NovasportsPrime.gr@HD" site_id="Novasports Prime">Novasports Prime</channel>
+  <channel site="novasports.gr" lang="el" xmltv_id="NovasportsStart.gr@HD" site_id="ΝovasportsStart">ΝovasportsStart</channel>
+  </channels>

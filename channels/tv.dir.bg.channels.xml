@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv.dir.bg" lang="bg" xmltv_id="DiscoveryChannel.bg@SD" site_id="4">Discovery Channel</channel>
+  <channel site="tv.dir.bg" lang="bg" xmltv_id="Kanal3.bg@SD" site_id="13">Kanal 3 (Канал 3)</channel>
+  <channel site="tv.dir.bg" lang="bg" xmltv_id="NickJr.bg@SD" site_id="97">Nick Jr</channel>
+  <channel site="tv.dir.bg" lang="bg" xmltv_id="Nickelodeon.bg@SD" site_id="78">Nickelodeon</channel>
+  <channel site="tv.dir.bg" lang="bg" xmltv_id="RING.bg@SD" site_id="59">Ring.bg (bTV Sport)</channel>
+  <channel site="tv.dir.bg" lang="bg" xmltv_id="TVEvropa.bg@SD" site_id="91">Euronews Bulgaria (f.k.a Evropa TV)</channel>
+  <channel site="tv.dir.bg" lang="bg" xmltv_id="CineStarTV.tv" site_id="29">CineStar TV</channel>
+  </channels>

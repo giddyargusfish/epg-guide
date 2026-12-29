@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="vodafone.pt" lang="pt" xmltv_id="24Kitchen.pt@HD" site_id="2844">24Kitchen</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="ABolaTV.pt@HD" site_id="5583">A Bola TV</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="AMC.pt@HD" site_id="2996">AMC</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="AXN.pt@HD" site_id="2713">AXN</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="AXNMovies.pt@HD" site_id="2700">AXN Movies</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="AXNWhite.pt@HD" site_id="2833">AXN White</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="AfroMusicChannel.pt@HD" site_id="8606">Afro Music Channel</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="AlJazeeraEnglish.qa@SD" site_id="2784">Al Jazeera English</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="BTV.pt@HD" site_id="3405">BTV</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="Bloomberg.us@SD" site_id="2760">Bloomberg</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="CMTV.pt@HD" site_id="3414">CMTV</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="CNNPortugal.pt@HD" site_id="5678">CNN Portugal</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="Cacavision.pt@HD" site_id="4861">Caçavision</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="Canal11.pt@HD" site_id="5585">Canal 11</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="Canal180.pt@HD" site_id="2815">Canal 180</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="CanalPanda.pt@HD" site_id="7185">Canal Panda</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="CanalQ.pt@HD" site_id="2902">Canal Q</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="CancaoNova.pt@SD" site_id="2709">Canção Nova</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="CartoonNetwork.pt@HD" site_id="8006">Cartoon Network</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="CasaeCozinha.pt@HD" site_id="7090">Casa e Cozinha</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="DWEnglish.de@SD" site_id="2781">DW English</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="DayStarTV.us@HD" site_id="8975">DayStar TV</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="DiscoveryChannel.pt@HD" site_id="2914">Discovery Channel</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="DisneyChannel.pt@HD" site_id="8897">Disney Channel</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="EEntertainment.pt@HD" site_id="2837">E! Entertainment</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="Eurosport1.pt@HD" site_id="2675">Eurosport 1</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="Eurosport2.pt@HD" site_id="5043">Eurosport 2</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="FightNetwork.pt@HD" site_id="2903">Fight Network</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="Fightbox.pt@HD" site_id="2720">Fightbox</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="FoodNetwork.pt@HD" site_id="2994">Food Network</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="France24English.fr@SD" site_id="2769">France 24 English</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="FuelTV.pt@HD" site_id="2692">Fuel TV</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="KuriakosTV.pt@HD" site_id="2927">Kuriakos TV</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="MCMPop.pt@HD" site_id="8646">MCM Pop</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="MCMTop.pt@HD" site_id="2779">MCM Top</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="MEZZO.pt@SD" site_id="2761">MEZZO</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="Nickelodeon.pt@HD" site_id="8645">Nickelodeon</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="Odisseia.pt@HD" site_id="3016">Odisseia</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="PandaKids.pt@HD" site_id="7188">Panda Kids</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="PortoCanal.pt@HD" site_id="2768">Porto Canal</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="RTP1.pt@HD" site_id="3028">RTP 1</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="RTP2.pt@HD" site_id="2825">RTP 2</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="RTPAcores.pt@HD" site_id="7084">RTP Açores</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="RTPAfrica.pt@SD" site_id="2728">RTP África</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="RTPMadeira.pt@HD" site_id="8424">RTP Madeira</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="RTPMemoria.pt@HD" site_id="2727">RTP Memória</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="RecordNews.pt@SD" site_id="2812">Record News</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="S.pt@HD" site_id="5609">S+</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SETMax.in@SD" site_id="2794">SET Max</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SIC.pt@HD" site_id="2670">SIC</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SICCaras.pt@HD" site_id="2937">SIC Caras</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SICK.pt@HD" site_id="2938">SIC K</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SICMulher.pt@HD" site_id="2936">SIC Mulher</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SICNoticias.pt@HD" site_id="2935">SIC Notícias</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SICRadical.pt@HD" site_id="2915">SIC Radical</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SPORTTV.pt@HD" site_id="2930">SPORT TV+</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SPORTTV1.pt@HD" site_id="2729">SPORT TV 1</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SPORTTV2.pt@HD" site_id="2730">SPORT TV 2</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SPORTTV3.pt@HD" site_id="2731">SPORT TV 3</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SPORTTV4.pt@HD" site_id="2811">SPORT TV 4</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SPORTTV5.pt@HD" site_id="2719">SPORT TV 5</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="STARLife.pt@HD" site_id="2717">STAR Life</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SportingTV.pt@HD" site_id="3004">Sporting TV</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="SyFy.pt@HD" site_id="2701">SyFy</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="TLC.pt@HD" site_id="8398">TLC</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="TV5Monde.fr@SD" site_id="2742">TV5 Monde</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="TVI.pt@HD" site_id="2671">TVI</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="TVIReality.pt@HD" site_id="8397">TVI Reality</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="TraceToca.pt@SD" site_id="2723">Trace Toca</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="TraceUrban.pt@HD" site_id="3015">Trace Urban</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="TravelChannel.pt@HD" site_id="2993">Travel Channel</channel>
+  <channel site="vodafone.pt" lang="pt" xmltv_id="UtsavPlus.in@SD" site_id="2808">Utsav Plus</channel>
+  </channels>

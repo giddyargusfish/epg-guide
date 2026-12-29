@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="mon-programme-tv.be" lang="fr" xmltv_id="AlticeStudio.fr@SD" site_id="1723/programme-television-altice-studio">ALTICE STUDIO</channel>
+  <channel site="mon-programme-tv.be" lang="fr" xmltv_id="CANVAS.mon-programme-tv" site_id="581/programme-television-canvas">CANVAS</channel>
+  <channel site="mon-programme-tv.be" lang="fr" xmltv_id="ELEVENSPORTS1.mon-programme-tv" site_id="1377/programme-television-eleven-sports-1">ELEVEN SPORTS 1</channel>
+  <channel site="mon-programme-tv.be" lang="fr" xmltv_id="VTMKids.be@SD" site_id="1170/programme-television-vtm-kids">VTM KIDS</channel>
+  </channels>

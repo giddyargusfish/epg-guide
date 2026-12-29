@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="osn.com" lang="en" xmltv_id="AlraiTV.kw@SD" site_id="9043">Al Rai TV</channel>
+  <channel site="osn.com" lang="en" xmltv_id="History2MiddleEast.us@SD" site_id="5667">H2 HD</channel>
+  <channel site="osn.com" lang="en" xmltv_id="OSNComedy.ae@SD" site_id="4508">OSNtv Comedy</channel>
+  <channel site="osn.com" lang="en" xmltv_id="OSNKids.ae@SD" site_id="4506">OSNtv Kids</channel>
+  <channel site="osn.com" lang="en" xmltv_id="OSNMoviesAction.ae@SD" site_id="302">OSNtv Movies Action</channel>
+  <channel site="osn.com" lang="en" xmltv_id="OSNMoviesHollywood.ae@SD" site_id="4503">OSNtv Movies Hollywood</channel>
+  <channel site="osn.com" lang="en" xmltv_id="OSNMoviesPremiere.ae@SD" site_id="301">OSNtv Movies Premiere</channel>
+  <channel site="osn.com" lang="en" xmltv_id="OSNShowcase.ae@SD" site_id="304">OSNtv Showcase</channel>
+  <channel site="osn.com" lang="en" xmltv_id="OSNYahalaAflam.ae@SD" site_id="306">OSNtv Yahala Aflam</channel>
+  <channel site="osn.com" lang="en" xmltv_id="OSNYahalaBilArabi.ae@SD" site_id="309">OSNtv Yahala Bil Arabi</channel>
+  <channel site="osn.com" lang="en" xmltv_id="TLCArabia.us@SD" site_id="308">TLC HD</channel>
+  </channels>

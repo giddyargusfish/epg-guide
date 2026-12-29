@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="programetv.ro" lang="ro" xmltv_id="Acasa.ro@SD" site_id="acasa">Acasa</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="AcasaGold.ro@SD" site_id="acasa-gold">Acasa Gold</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="AlfaOmegaTV.ro@SD" site_id="alfa-omega-tv">Alfa Omega TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="Antena1.ro@SD" site_id="antena-1">Antena 1</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="Antena3CNN.ro@HD" site_id="antena-3-cnn-hd">Antena 3 CNN HD</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="AntenaStars.ro@SD" site_id="antena-stars">Antena Stars</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="BollywoodClassic.ro@SD" site_id="bollywood-classic">Bollywood Classic</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="BollywoodTV.ro@SD" site_id="bollywood-tv">Bollywood TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="CineMaraton.ro@SD" site_id="cinemaraton">Cinemaraton</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="ComedyCentral.ro@SD" site_id="comedy-central">Comedy Central</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="DigiAnimalWorld.ro@SD" site_id="digi-animal-world">Digi Animal World</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="DigiLife.ro@SD" site_id="digi-life">Digi Life</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="DigiWorld.ro@SD" site_id="digi-world">Digi World</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="DiscoveryChannel.ro@SD" site_id="discovery-channel">Discovery Channel</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="DisneyChannel.ro@SD" site_id="disney-channel">Disney Channel</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="DuckTV.ro@SD" site_id="duck-tv">Duck TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="EtnoTV.ro@SD" site_id="etno-tv">Etno TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="FavoritTV.ro@SD" site_id="favorit">Favorit</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="FilmNow.ro@SD" site_id="film-now">Film Now</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="HBO.ro@SD" site_id="hbo">HBO</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="HBO2.ro@SD" site_id="hbo-2">HBO 2</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="HBO3.ro@SD" site_id="hbo-3">HBO 3</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="HappyChannel.ro@SD" site_id="happy-channel">Happy Channel</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="HtMusicChannel.ro@SD" site_id="hit-music-channel">H!T Music Channel</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="KissTV.ro@SD" site_id="kiss-tv">Kiss TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="MagicTV.ro@SD" site_id="magic-tv">Magic TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="MoozDance.ro@SD" site_id="mooz-dance">Mooz Dance</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="MusicChannel.ro@SD" site_id="music-channel">Music Channel</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="NasulTV.ro@SD" site_id="nasul-tv">Nasul TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="National24Plus.ro@SD" site_id="national-24-plus">National 24 Plus</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="NationalTV.ro@SD" site_id="national-tv">National TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="NickJr.ro@SD" site_id="nick-jr">Nick Jr</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="Nickelodeon.ro@SD" site_id="nickelodeon">Nickelodeon</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="Nicktoons.ro@SD" site_id="nicktoons">Nicktoons</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="OrangeSport1.ro@SD" site_id="orange-sport-1-hd">Orange Sport 1 HD</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="OrangeSport2.ro@SD" site_id="orange-sport-2-hd">Orange Sport 2 HD</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="OrangeSport3.ro@SD" site_id="orange-sport-3-hd">Orange Sport 3 HD</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="OrangeSport4.ro@SD" site_id="orange-sport-4-hd">Orange Sport 4 HD</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="PROTV.ro@SD" site_id="pro-tv">PRO TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="Prima4K.ro@SD" site_id="prima-4k">Prima 4K</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="PrimaSport1.ro@SD" site_id="prima-sport-1">Prima Sport 1</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="PrimaSport2.ro@SD" site_id="prima-sport-2">Prima Sport 2</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="PrimaSport3.ro@SD" site_id="prima-sport-3">Prima Sport 3</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="PrimaSport4.ro@SD" site_id="prima-sport-4">Prima Sport 4</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="ProArena.ro@SD" site_id="pro-arena-hd">Pro Arena HD</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="ProCinema.ro@SD" site_id="pro-cinema-hd">Pro Cinema HD</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="RealitateaPlus.ro@SD" site_id="realitatea-plus">Realitatea Plus</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="RomaniaTV.ro@SD" site_id="romania-tv">România TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="SperantaTV.ro@SD" site_id="speranta-tv">Speranta TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TLC.ro@SD" site_id="tlc">TLC</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TVPaprika.ro@SD" site_id="tv-paprika">TV Paprika</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TVR1.ro@SD" site_id="tvr-1">TVR 1</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TVR2.ro@SD" site_id="tvr-2">TVR 2</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TVR3.ro@SD" site_id="tvr-3">TVR 3</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TVRCluj.ro@SD" site_id="tvr-cluj">TVR Cluj</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TVRTarguMures.ro@SD" site_id="tvr-targu-mures">TVR Târgu Mureș</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TarafTV.ro@SD" site_id="taraf-tv">Taraf TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TeenNick.ro@SD" site_id="teennick">TeenNick</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TravelMix.ro@SD" site_id="travel-mix">Travel Mix</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="TrinitasTV.ro@SD" site_id="trinitas-tv">Trinitas TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="BucurestiTV.programetv" site_id="bucuresti-tv">Bucuresti TV</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="Cinethronix.programetv" site_id="cinethronix">Cinethronix</channel>
+  <channel site="programetv.ro" lang="ro" xmltv_id="ZUTV.ro@SD" site_id="zu-tv">ZU TV</channel>
+  </channels>

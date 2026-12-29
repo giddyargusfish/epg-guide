@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tvplus.com.tr" lang="tr" xmltv_id="AdaTV.cy@SD" site_id="67">KIBRIS ADA TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="AkitTV.tr@SD" site_id="13">AKİT TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="BenguturkTV.tr@SD" site_id="47">BENGÜTÜRK</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="BeyazTV.tr@SD" site_id="135">BEYAZ TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="BizimevTV.tr@SD" site_id="118">BİZİM EV TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="BluTVPlay1.tr@HD" site_id="4300">BluTV Play 1</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="CartoonNetwork.tr@SD" site_id="20">CARTOON NETWORK</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="DMAX.tr@SD" site_id="180">DMAX</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="DiscoveryChannel.tr@SD" site_id="8">DISCOVERY CHANNEL</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="DisneyJr.tr@SD" site_id="149">DISNEY JUNIOR</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="Ekoturk.tr@SD" site_id="100">EKOTÜRK</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="FBTV.tr@SD" site_id="148">FB TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="FMTV.tr@SD" site_id="163">FM TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="FX.tr@HD" site_id="131">FX</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="HaberGlobal.tr@SD" site_id="5">HABER GLOBAL</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="KRT.tr@SD" site_id="111">KRT TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="Kanal23.tr@SD" site_id="2359">KANAL 23</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="Kanal33.tr@SD" site_id="146">KANAL 33</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="KanalV.tr@SD" site_id="114">KANAL V</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="KonTV.tr@SD" site_id="63">KONTV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="MeltemTV.tr@SD" site_id="138">MELTEM TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="MinikaCocuk.tr@SD" site_id="102">MİNİKA ÇOCUK</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="MinikaGo.tr@SD" site_id="7">MİNİKA GO</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="NOWTV.tr@SD" site_id="93">NOW</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="NTV.tr@SD" site_id="81">NTV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="NationalGeographicWild.tr@SD" site_id="139">NATIONAL GEOGRAPHIC WILD</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="NickJr.tr@SD" site_id="4353">Nick JR</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="Nickelodeon.tr@SD" site_id="4487">NICKELODEON</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="PowerTV.tr@SD" site_id="172">POWER TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="SSport2.tr@SD" site_id="170">S SPORT 2</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="SemerkandTV.tr@SD" site_id="97">SEMERKAND</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="Sinema1001.tr@SD" site_id="181">SİNEMA TV 1001</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="Sinema1002.tr@SD" site_id="190">SİNEMA 1002</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="SinemaAile2.tr@SD" site_id="182">SİNEMA AİLE 2</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="SinemaAksiyon.tr@SD" site_id="129">SİNEMA TV AKSİYON</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="SinemaAksiyon2.tr@SD" site_id="196">SİNEMA AKSİYON 2</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="SinemaKomedi.tr@SD" site_id="154">SİNEMA KOMEDİ</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="SinemaTV.tr@SD" site_id="166">SİNEMA TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="SportsTV.tr@SD" site_id="173">SPORTS TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="TRT2.tr@SD" site_id="83">TRT 2</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="TRTSporYildiz.tr@SD" site_id="205">TRT SPOR YILDIZ</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="TV100.tr@SD" site_id="179">TV100</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="TV85.tr@SD" site_id="188">TV8,5</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="TVNET.tr@SD" site_id="92">TVNET</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="TarihTV.tr@SD" site_id="4253">TARIH TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="Tele1.tr@SD" site_id="189">TELE1</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="Teve2.tr@SD" site_id="95">TEVE2</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="VavTV.tr@SD" site_id="2859">VAV TV</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="ViasatExplore.tr@SD" site_id="59">VIASAT EXPLORE</channel>
+  <channel site="tvplus.com.tr" lang="tr" xmltv_id="ViasatHistory.tr@SD" site_id="44">VIASAT HISTORY</channel>
+  </channels>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="dazn.com" lang="es" xmltv_id="DAZNF1.dazn" site_id="es#ng4ei1s4tvvk182ndxjeaj08p">DAZN F1®</channel>
+  <channel site="dazn.com" lang="de" xmltv_id="MLBNetwork.dazn" site_id="db90fd73f6cv14nn9ux8jf6n9">MLB Network</channel>
+  <channel site="dazn.com" lang="de" xmltv_id="NFLNetwork.dazn" site_id="r0kudpubxdhq1pg22sywrz2w3">NFL Network</channel>
+  <channel site="dazn.com" lang="de" xmltv_id="RedBullTV.dazn" site_id="jr0lzor3xjhq1e2rotqdu3zhh">Red Bull TV</channel>
+  </channels>

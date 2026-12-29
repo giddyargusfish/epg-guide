@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="entertainment.ie" lang="en" xmltv_id="SkyCinemaFamily.entertainment" site_id="sky-cinema-family">Sky Cinema Family</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="SkyCinemaHits.entertainment" site_id="sky-cinema-hits">Sky Cinema Hits</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="SkyCinemaSciFiHorror.entertainment" site_id="sky-cinema-sci-fi-horror">Sky Cinema Sci-Fi - Horror</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="SkySportsAction.entertainment" site_id="sky-sports-action">Sky Sports Action</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="SkySportsArena.entertainment" site_id="sky-sports-arena">Sky Sports Arena</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="SkySportsNews.entertainment" site_id="sky-sports-news">Sky Sports News</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="SkySportsRacing.entertainment" site_id="sky-sports-racing">Sky Sports Racing</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="TNTSports1.entertainment" site_id="tnt-sports-1">TNT Sports 1</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="TNTSports2.entertainment" site_id="tnt-sports-2">TNT Sports 2</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="TNTSports3.entertainment" site_id="tnt-sports-3">TNT Sports 3</channel>
+  <channel site="entertainment.ie" lang="en" xmltv_id="TNTSports4.entertainment" site_id="tnt-sports-4">TNT Sports 4</channel>
+  </channels>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="elcinema.com" lang="en" xmltv_id="AlIraqia.iq@SD" site_id="1349">Iraqia TV</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="AlManar.lb@SD" site_id="1321">Al-Manar</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="AlNahar.eg@SD" site_id="1193">Al Nahar TV</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="AlRasheedTV.iq@SD" site_id="1306">Alrasheed</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="BahrainTV.bh@SD" site_id="1368">Bahrain TV</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="DiscoveryChannelMiddleEastAfrica.us@SD" site_id="1272">Discovery</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="DubaiOne.ae@SD" site_id="1173">Dubai One</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="DubaiZaman.ae@SD" site_id="1283">Dubai Zaman</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="EgyptianTV.eg@SD" site_id="1119">Egyptian TV</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="LBCInternational.lb@SD" site_id="1168">LBCI</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBC3.ae@SD" site_id="1241">إم بي سي 3</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBC5.ae@SD" site_id="1354">إم بي سي 5</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBCIraq.iq@SD" site_id="1340">إم بي سي العراق</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBCMasr2.eg@SD" site_id="1278">إم بي سي مصر 2</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="MBCMax.ae@SD" site_id="1132">MBC MAX</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="MTV.lb@SD" site_id="1296">MTV</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="NationalGeographicAbuDhabi.ae@SD" site_id="1266">National Geogra...</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="OnDrama.eg@SD" site_id="1134">ON Drama</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="OnE.eg@SD" site_id="1203">ON E</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="SalamTV.ly@SD" site_id="1360">Salam TV</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="SamaDubai.ae@SD" site_id="1177">Sama Dubai</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="TeN.eg@SD" site_id="1280">TeN TV</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="ZeeAlwan.ae@SD" site_id="1261">Zee alwan</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="beINDrama1.qa@SD" site_id="1309">beIN Drama</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="beINMovies1Premiere.qa@SD" site_id="1322">BEIN MOVIES PRE...</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="beINMovies2Action.qa@SD" site_id="1323">BEIN MOVIES ACTION</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="beINMovies3Drama.qa@SD" site_id="1324">BEIN MOVIES DRAMA</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="beINSeries1.qa@SD" site_id="1327">BeIn Series HD 1</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="beINSeries2.qa@SD" site_id="1328">beIN Series HD 2</channel>
+  </channels>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="web.magentatv.de" lang="de" xmltv_id="BadenTV.de@SD" site_id="3685">Baden TV</channel>
+  <channel site="web.magentatv.de" lang="de" xmltv_id="Channel21.de@SD" site_id="5176">CHANNEL21</channel>
+  <channel site="web.magentatv.de" lang="de" xmltv_id="OberpfalzTV.de@SD" site_id="141">Oberpfalz TV</channel>
+  <channel site="web.magentatv.de" lang="de" xmltv_id="RNF.de@SD" site_id="246">RNF</channel>
+  <channel site="web.magentatv.de" lang="de" xmltv_id="SkySport11.de@SD" site_id="187">Sky Sport 9</channel>
+  </channels>

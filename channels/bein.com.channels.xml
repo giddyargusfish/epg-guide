@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="bein.com" lang="ar" xmltv_id="AlJazeeraDocumentary.qa@SD" site_id="entertainment#26">26</channel>
+  <channel site="bein.com" lang="en" xmltv_id="beINSPORTSXTRA3.bein" site_id="sports#19">beINSPORTSXTRA3</channel>
+  <channel site="bein.com" lang="ar" xmltv_id="beINGourmet.qa@SD" site_id="entertainment#12">beINGOURMET</channel>
+  <channel site="bein.com" lang="en" xmltv_id="beINMovies4Family.qa@SD" site_id="entertainment#4">beINMOVIES4</channel>
+  <channel site="bein.com" lang="en" xmltv_id="beINSports9.qa@MENA" site_id="sports#9">beINSPORTS9</channel>
+  </channels>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="directv.com" lang="en" xmltv_id="CinemaDinamita.directv" site_id="f516dba2-3345-4070-a774-ca25b848026d">Cinema Dinamita</channel>
+  <channel site="directv.com" lang="en" xmltv_id="FOXSports1.directv" site_id="454a64a1-89a7-415b-a315-c3c3ac505198">FOX Sports 1</channel>
+  <channel site="directv.com" lang="en" xmltv_id="FightNetwork.directv" site_id="ea4a382a-356e-4693-9a4d-36782f1f2713">Fight Network</channel>
+  <channel site="directv.com" lang="en" xmltv_id="NBCSportsBayArea.directv" site_id="d81e8266-2da9-45c2-a40f-13bd27742daa">NBC Sports Bay Area</channel>
+  <channel site="directv.com" lang="en" xmltv_id="NHLNetwork.directv" site_id="08501d13-3285-41a4-80f8-729d20cb0348">NHL Network</channel>
+  </channels>

@@ -1,27 +1,36 @@
-"""Merge per-site XMLTV files into one guide, streaming, deduping channels by id."""
-import sys, os, glob, re
+"""Merge per-site XMLTV files into one guide. Adds the playlist's own channel names as extra display-names."""
+import sys, os, glob, json
 import xml.etree.ElementTree as ET
 src, out = sys.argv[1], sys.argv[2]
+names = json.load(open(sys.argv[3], encoding='utf-8')) if len(sys.argv) > 3 else {}
 files = sorted(glob.glob(os.path.join(src, '*.xml')))
-seen = set()
+seen = set(); progs = 0
 with open(out, 'w', encoding='utf-8') as w:
-    w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv date="" generator-info-name="iptv-org/epg via epg-guide">\n')
+    w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="iptv-org/epg via epg-guide">\n')
     for phase in ('channel', 'programme'):
         for f in files:
             try:
                 for ev, el in ET.iterparse(f, events=('end',)):
-                    if el.tag != phase:
-                        if el.tag in ('channel', 'programme'):
-                            el.clear()
+                    if el.tag not in ('channel', 'programme'):
                         continue
+                    if el.tag != phase:
+                        el.clear(); continue
                     if phase == 'channel':
                         cid = el.get('id')
                         if cid in seen:
                             el.clear(); continue
                         seen.add(cid)
-                    w.write(ET.tostring(el, encoding='unicode'))
+                        have = {d.text for d in el.findall('display-name')}
+                        pos = len(el.findall('display-name'))
+                        for n in names.get(cid, []):
+                            if n not in have:
+                                d = ET.Element('display-name'); d.text = n
+                                el.insert(pos, d); pos += 1; have.add(n)
+                    else:
+                        progs += 1
+                    w.write(ET.tostring(el, encoding='unicode') + '\n')
                     el.clear()
             except ET.ParseError as e:
                 print(f'skip {f} ({phase}): {e}', file=sys.stderr)
     w.write('</tv>\n')
-print(f'{len(files)} site files, {len(seen)} channels')
+print(f'{len(files)} site files, {len(seen)} channels, {progs} programmes')

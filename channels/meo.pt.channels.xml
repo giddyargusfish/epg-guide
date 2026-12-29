@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="meo.pt" lang="pt" xmltv_id="AMCBreak.pt@SD" site_id="AMCBRE">AMC Break</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="AfroMusicChannel.ao@SD" site_id="AFRO">Afro Music</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="CanalHollywood.pt@SD" site_id="HOLHD">Hollywood</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="CineMundo.pt@SD" site_id="CINEHD">Cinemundo</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="DAZN5.uk@Portugal" site_id="DAZN5">DAZN 5</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="DisneyJr.pt@SD" site_id="LIVE2">Disney Junior</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="Historia.pt@SD" site_id="HISTHD">História</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="M6International.fr@SD" site_id="M6">M6</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="MeoDestaques.pt@SD" site_id="DEST">MEO Destaques</channel>
+  </channels>

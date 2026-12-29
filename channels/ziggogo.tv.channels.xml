@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="ziggogo.tv" lang="nl" xmltv_id="100NLTV.nl@SD" site_id="NL_000133_019271">100% NL TV</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="AT5.nl@SD" site_id="NL_000149_019210">AT5</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ESPN.nl@HD" site_id="NL_000107_019441">ESPN</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ESPN2.nl@HD" site_id="NL_000108_019561">ESPN 2</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ESPN3.nl@HD" site_id="NL_000109_019464">ESPN 3</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ESPN4.nl@HD" site_id="NL_000110_019562">ESPN 4</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="Family7.nl@SD" site_id="NL_000081_020051">Family7</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="Film1Action.nl@SD" site_id="NL_000053_019653">Film1 Action</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="Film1Drama.nl@SD" site_id="NL_000055_019645">Film1 Drama</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="Film1Family.nl@SD" site_id="NL_000054_019654">Film1 Family</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="Film1Premiere.nl@SD" site_id="NL_000052_019655">Film1 Premiere</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="NH.nl@SD" site_id="NL_000142_019211">NH</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ONS.nl@SD" site_id="NL_000030_019152">ONS</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="OmroepBrabant.nl@SD" site_id="NL_000147_019593">Omroep Brabant</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="OmroepFlevoland.nl@SD" site_id="NL_000141_019209">Omroep Flevoland</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="OmroepWest.nl@SD" site_id="NL_000144_019212">RTV West</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="OmroepZeeland.nl@SD" site_id="NL_000146_019213">Omroep Zeeland</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="RTLCrime.nl@SD" site_id="NL_000056_019483">RTL Crime</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="RTLLounge.nl@SD" site_id="NL_000072_019298">RTL Lounge</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="RTLTelekids.nl@SD" site_id="NL_000093_019299">RTL Telekids</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="RTLZ.nl@SD" site_id="NL_000012_019191">RTL Z</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="RTV7.nl@SD" site_id="NL_000049_019514">RTV7</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="RTVDrenthe.nl@SD" site_id="NL_000138_019591">RTV Drenthe</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="RTVNoord.nl@SD" site_id="NL_000136_019583">RTV Noord</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="RTVOost.nl@SD" site_id="NL_000139_019592">Oost</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="RTVUtrecht.nl@SD" site_id="NL_000143_019207">RTV Utrecht</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="SBS6.nl@SD" site_id="NL_000006_019130">SBS6</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="SBS9.nl@SD" site_id="NL_000019_019671">SBS9</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="SLAMTV.nl@SD" site_id="NL_000125_019294">SLAM!TV</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="TV538.nl@SD" site_id="NL_000122_019495">TV538</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="TVOranje.nl@SD" site_id="NL_000132_019278">TV Oranje</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="XITE.nl@SD" site_id="NL_000025_019708">XITE</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ZiggoSport.nl@HD" site_id="NL_000014_019661">Ziggo Sport</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ZiggoSport2.nl@HD" site_id="NL_000095_019371">Ziggo Sport 2</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ZiggoSport3.nl@HD" site_id="NL_000096_019382">Ziggo Sport 3</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ZiggoSport4.nl@HD" site_id="NL_000097_019370">Ziggo Sport 4</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ZiggoSport5.nl@HD" site_id="NL_000098_019255">Ziggo Sport 5</channel>
+  <channel site="ziggogo.tv" lang="nl" xmltv_id="ZiggoSport6.nl@HD" site_id="NL_000099_019256">Ziggo Sport 6</channel>
+  </channels>

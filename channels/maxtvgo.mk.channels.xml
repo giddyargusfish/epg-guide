@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="maxtvgo.mk" lang="mk" xmltv_id="AlfaTV.mk@SD" site_id="28">Алфа HD</channel>
+  <channel site="maxtvgo.mk" lang="mk" xmltv_id="BalkanMusicTV.mk@SD" site_id="3186681">Balkan Music HD</channel>
+  <channel site="maxtvgo.mk" lang="mk" xmltv_id="FoxMovies.rs@SD" site_id="610328">STAR MOVIES HD</channel>
+  <channel site="maxtvgo.mk" lang="mk" xmltv_id="MRT5.mk@SD" site_id="3197879">МРТ 5 HD</channel>
+  <channel site="maxtvgo.mk" lang="mk" xmltv_id="TVEdo.mk@SD" site_id="76">TV EDO</channel>
+  <channel site="maxtvgo.mk" lang="mk" xmltv_id="TVShenja.mk@SD" site_id="80">TV SHENJA</channel>
+  </channels>

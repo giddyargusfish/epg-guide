@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv.sfr.fr" lang="fr" xmltv_id="APlus.fr@SD" site_id="1990">A+</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ARTAflam1.sa@SD" site_id="3541">ART AFLAM 1</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ARTAflam2.sa@SD" site_id="579">ART AFLAM 2</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ARTCinema.sa@SD" site_id="625">ART CINEMA</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ARTHekayat2.sa@SD" site_id="3543">AL HEKAYAT 2</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="AlArabyTV.qa@SD" site_id="4093">Alaraby 1</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="AlArabyTV2.qa@SD" site_id="3020">Alaraby 2</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="AlJadeed.lb@SD" site_id="1283">Al Jadeed</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="AndaluciaTelevision.es@SD" site_id="2530">ANDALUCIA TV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="AsharqNews.sa@SD" site_id="3726">Asharq News</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="BFMGrandLille.fr@SD" site_id="930">BFM Grand Lille</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="CRTV.cm@SD" site_id="571">CRTV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="CarthagePlus.tn@SD" site_id="3376">Carthage+</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="DiziSmartMax.tr@SD" site_id="3736">Dizi</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ElBiladTV.dz@SD" site_id="2957">El Bilad TV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ElWatania2.tn@SD" site_id="3728">Watania 2</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="Gabon1ere.ga@SD" site_id="985">Gabon 1ère</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="GameOne.fr@Plus1" site_id="1167">Game One+1</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="GeoNews.pk@SD" site_id="951">Geo News</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="GolfporMovistarPlusPlus.es@SD" site_id="1295">GOLF+ HD</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="HaberturkTV.tr@SD" site_id="624">Habertürk</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="Kanal7Avrupa.tr@SD" site_id="2777">KANAL 7 AVRUPA</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="LocalVisaoTV.pt@SD" site_id="2347">Local Visao</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="MPlus.sa@SD" site_id="3810">Rotana M+</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="Medi1TVAfrique.ma@SD" site_id="665">Medi 1 TV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="NBN.lb@SD" site_id="1275">NBN</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="NCI.ci@SD" site_id="2913">NCI</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="NollywoodTV.fr@SD" site_id="1461">Nollywood TV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="NollywoodTVEpic.fr@SD" site_id="2343">Nollywood TV Epic</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ORTM1.ml@SD" site_id="697">ORTM</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="RMCSport3.fr@SD" site_id="3171">RMC Sport Live 3</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="RTG.mx@SD" site_id="1071">RTG</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="RTI1.ci@SD" site_id="846">RTI 1</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="RotanaAflamPlus.sa@SD" site_id="3540">Rotana Aflam+</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="RotanaComedy.sa@SD" site_id="3902">Rotana Comedy</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="RotanaKids.sa@SD" site_id="3548">Rotana Kids</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="SenTV.sn@SD" site_id="1640">SEN TV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="SyriaTV.sy@SD" site_id="4141">Syria TV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="TLC.fr@SD" site_id="1374">TLC</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="TV78.fr@SD" site_id="1023">TV78</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="TV8.tr@SD" site_id="1949">TV8 International</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="TeleMaroc.ma@SD" site_id="3380">Télé Maroc</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="TraceAfrica.fr@SD" site_id="1179">Trace Africa</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="TraceGospel.fr@SD" site_id="2022">Trace Gospel</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="TraceToca.fr@SD" site_id="1948">Trace Toca</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="VosgesTV.fr@SD" site_id="1095">vià Vosges</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="Weo.fr@SD" site_id="809">Wéo TV, La voix du nord</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="beINMoviesTurk.tr@SD" site_id="2756">BEIN MOVIES</channel>
+  </channels>

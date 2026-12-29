@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="musor.tv" lang="hu" xmltv_id="HetiTV.hu@SD" site_id="HETI_TV">Heti TV</channel>
+  <channel site="musor.tv" lang="hu" xmltv_id="JimJam.hu@SD" site_id="JIMJAM">JimJam</channel>
+  <channel site="musor.tv" lang="hu" xmltv_id="NickJr.hu@SD" site_id="NICKJR">Nick Jr</channel>
+  <channel site="musor.tv" lang="hu" xmltv_id="Nickelodeon.hu@SD" site_id="NICKELODEON">Nickelodeon</channel>
+  <channel site="musor.tv" lang="hu" xmltv_id="TLC.hu@SD" site_id="TLC">TLC (HD)</channel>
+  <channel site="musor.tv" lang="hu" xmltv_id="ViasatExplore.hu@SD" site_id="VIASATEXP">Viasat Explore (HD)</channel>
+  <channel site="musor.tv" lang="hu" xmltv_id="ViasatHistory.hu@SD" site_id="VIASATHIST">Viasat History (HD)</channel>
+  <channel site="musor.tv" lang="hu" xmltv_id="ViasatNature.hu@SD" site_id="VIASATNAT">Viasat Nature (HD)</channel>
+  </channels>

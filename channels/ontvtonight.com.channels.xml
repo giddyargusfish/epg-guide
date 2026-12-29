@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="ontvtonight.com" lang="en" xmltv_id="AdultSwim.ca@SD" site_id="ca#69021277/adult-swim">Adult Swim</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="CFCFDT.ca@SD" site_id="ca#69022452/ctv-montreal">CTV Montreal</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="CFRNDT.ca@SD" site_id="ca#69022497/ctv-edmonton">CTV Edmonton</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="CITVDT.ca@SD" site_id="ca#69022634/global-edmonton">Global Edmonton</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="CITYDT.ca@SD" site_id="ca#69022645/citytv-toronto">Citytv Toronto</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="CTVDramaChannel.ca@SD" site_id="ca#69038905/ctv-drama-channel-sd">CTV DRAMA Channel SD</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="CrimePlusInvestigation.ca@SD" site_id="ca#69021238/crime-investigation">Crime + Investigation</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="Evasion.ca@SD" site_id="ca#69033921/evasion-hdtv">Évasion HDTV</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="GameTV.ca@SD" site_id="ca#69027369/gametv">GameTV</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="NITV.au@Sydney" site_id="au#2545/nitv">NITV</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="SBS.au@Sydney" site_id="au#2333/sbs-one">SBS One</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="SBSWorldMovies.au@Sydney" site_id="au#2386/sbs-world-movies">SBS World Movies</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="AlFathTV.ontvtonight" site_id="us#4821560257/al-fath-tv">Al Fath TV</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="AlMayadeen.ontvtonight" site_id="us#1775526063/al-mayadeen">Al Mayadeen</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="CharityTV.ontvtonight" site_id="us#4821561562/charity-tv">Charity TV</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="Crave2East.ontvtonight" site_id="ca#69034835/crave-2-east">Crave 2 (East)</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="Crave3East.ontvtonight" site_id="ca#69034827/crave-3-east">Crave 3 (East)</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="DistrictofColumbiaNetwork.ontvtonight" site_id="us#69028304/district-of-columbia-network">District of Columbia Network</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="GeoKahani.ontvtonight" site_id="us#5289027086/geo-kahani">Geo Kahani</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="GlobalCalgary.ontvtonight" site_id="ca#69041496/global-calgary">Global Calgary</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="MTA3AlArabiya.ontvtonight" site_id="us#5034970504/mta-3-al-arabiya">MTA 3 Al Arabiya</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="OrangeTV.ontvtonight" site_id="us#69024332/orange-tv">Orange TV</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="PeachtreeTV.ontvtonight" site_id="us#69048937/peachtree-tv">Peachtree TV</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="RACINGCOM.ontvtonight" site_id="au#2842/racingcom">RACING.COM</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="RogersInternalUseOnly.ontvtonight" site_id="ca#898641490/rogers-internal-use-only">Rogers (Internal Use Only)</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="TlQubecCIVM.ontvtonight" site_id="ca#69047537/tele-quebec-civm">Télé-Québec (CIVM)</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="WillowCricket.ontvtonight" site_id="us#69029342/willow-cricket">Willow Cricket</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="WNetwork.ca@East" site_id="ca#69023814/w-network-east">W Network (East)</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="YTV.ca@East" site_id="ca#69034624/ytv-east">YTV (East)</channel>
+  </channels>

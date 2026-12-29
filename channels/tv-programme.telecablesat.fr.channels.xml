@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="APlusInternational.fr@SD" site_id="2049">A+ International France</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="CanalPlusFamily.fr@SD" site_id="657">Canal+ KIDS</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="DisneyChannel.be@SD" site_id="1967">Disney Channel Wallonia</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="OCSCity.fr@SD" site_id="733">OCS City</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="VOOsportWorld1.be@SD" site_id="413">VOOsport World 1</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="VOOsportWorld2.be@SD" site_id="414">VOOsport World 2</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="VOOsportWorld3.be@SD" site_id="472">VOOsport World 3</channel>
+  </channels>

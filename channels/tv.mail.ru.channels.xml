@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="tv.mail.ru" lang="ru" xmltv_id="A1.ru@HD" site_id="1718">А1 HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="AmediaHit.ru@HD" site_id="2716">Amedia Hit HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="AmediaPremium.ru@HD" site_id="1683">Amedia Premium HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="BRIDGE.ru@SD" site_id="853">BRIDGE TV</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="ChannelOne.ru@HD" site_id="1693">Первый канал HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Che.ru@SD" site_id="2068">Че</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Dikayaokhota.ru@HD" site_id="2310">Дикая охота HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Dikayarybalka.ru@HD" site_id="2309">Дикая рыбалка HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Domkino.ru@HD" site_id="2874">Дом кино HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="DomkinoPremium.ru@HD" site_id="2873">Дом кино Премиум HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="ETV.ru@SD" site_id="2136">E TV</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="EuropaPlusTV.ru@HD" site_id="1660">Europa Plus TV HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Evrokino.ru@HD" site_id="2751">Еврокино HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="ExtremeSportsChannel.ru@SD" site_id="1066">Extreme Sports</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="FashionTV.ru@SD" site_id="1282">Fashion TV</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="FeniksplusKino.ru@SD" site_id="1010">Феникс+Кино</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Fox.ru@HD" site_id="2678">FOX HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Hit.ru@HD" site_id="3141">Хит HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="IllusionPlus.ru@SD" site_id="1007">Иллюзион +</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="KHL.ru@HD" site_id="1590">Телеканал КХЛ HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="KinoTV.ru@HD" site_id="2180">Кино ТВ HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Kinomix.ru@HD" site_id="2863">Киномикс HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Kinozal3.ru@SD" site_id="2741">Кинозал 3</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Konniymir.ru@HD" site_id="2856">Конный мир HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="LaMinorTV.ru@SD" site_id="901">Ля-минор. Мой музыкальный</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Life.ru@HD" site_id="2805">LifeNews HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="MMATVcom.ru@HD" site_id="2881">M1 Global HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="MatchArena.ru@HD" site_id="2124">МАТЧ! Арена HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="MatchFutbol1.ru@HD" site_id="1436">МАТЧ! Футбол 1 HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="MatchFutbol2.ru@HD" site_id="1405">МАТЧ! Футбол 2 HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="MatchFutbol3.ru@HD" site_id="2681">МАТЧ! Футбол 3 HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="MatchIgra.ru@HD" site_id="2680">Матч! Игра HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Mir.ru@SD" site_id="717">МИР</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Mir24.ru@HD" site_id="2698">МИР 24 HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Moskva24.ru@SD" site_id="843">Москва-24</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Muzhskoekino.ru@HD" site_id="2820">Мужское кино HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="NTV.ru@HD" site_id="2622">НТВ HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="NashKinoroman.ru@SD" site_id="2200">Душевное HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Nashekrutoe.ru@SD" site_id="2199">Наше</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="OceanTV.ru@SD" site_id="1309">Ocean TV</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Ohotnikirybolov.ru@HD" site_id="1700">Охотник и Рыболов HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Priklyucheniya.ru@HD" site_id="1250">Приключения HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="RBKTV.ru@SD" site_id="1126">РБК</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="RENTV.ru@HD" site_id="2580">РЕН ТВ HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="RT.ru@HD" site_id="2731">Russia Today HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="RTGTV.ru@HD" site_id="1817">Russian Travel Guide HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="RussiaK.ru@SD" site_id="1169">Культура</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="RussianMusicBox.ru@HD" site_id="2194">RUSSIAN MUSICBOX HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="ShansonTV.ru@SD" site_id="1129">Шансон-TB</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="Shokiruyushchee.ru@HD" site_id="773">Шокирующее HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="TNT.ru@HD" site_id="2227">ТНТ HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="TraceUrban.fr@HD" site_id="2753">Trace Urban HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="TravelPlusAdventure.ru@HD" site_id="1521">Travel+Adventure HD</channel>
+  <channel site="tv.mail.ru" lang="ru" xmltv_id="vijuPlusSport.ru@HD" site_id="1818">viju+ Sport HD</channel>
+  </channels>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="epg.telemach.ba" lang="bs" xmltv_id="Grand2.rs@SD" site_id="1520">Grand narodna televizija 2 (BIH)</channel>
+  <channel site="epg.telemach.ba" lang="hr" xmltv_id="AlternativnaTV.epg" site_id="32">Alternativna TV</channel>
+  <channel site="epg.telemach.ba" lang="hr" xmltv_id="IzvornaTV.epg" site_id="675">Izvorna TV</channel>
+  <channel site="epg.telemach.ba" lang="hr" xmltv_id="PosavinaTV.epg" site_id="541">Posavina TV</channel>
+  <channel site="epg.telemach.ba" lang="hr" xmltv_id="TVBugojno.epg" site_id="480">TV Bugojno</channel>
+  </channels>

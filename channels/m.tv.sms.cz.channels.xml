@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="m.tv.sms.cz" lang="pl" xmltv_id="4FunTV.pl@SD" site_id="4Fun.TV">4Fun.TV</channel>
+  <channel site="m.tv.sms.cz" lang="pl" xmltv_id="AdventureTV.pl@SD" site_id="Adventure+TV+%28pl%29">Adventure TV (pl)</channel>
+  <channel site="m.tv.sms.cz" lang="hr" xmltv_id="AlJazeeraBalkans.ba@SD" site_id="Al+Jazeera+Balkans">Al Jazeera Balkans</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="CSFilm.cz@SD" site_id="CS+Film">CS Film</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="CSMystery.cz@SD" site_id="CS+Mystery">CS Mystery</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="CTSport.cz@SD" site_id="%C8T4+Sport">T4 Sport</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="CanalPlusSport1.cz@SD" site_id="Canal%2B+Sport">Canal+ Sport</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Cinemax2CentralEurope.hu@HD" site_id="Cinemax+2">Cinemax 2</channel>
+  <channel site="m.tv.sms.cz" lang="hu" xmltv_id="ComedyCentral.hu@SD" site_id="Comedy+Central+%28hu%29">Comedy Central (hu)</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="CredoTV.ro@SD" site_id="Credo">Credo</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="DisneyChannel.cz@SD" site_id="Disney+Channel">Disney Channel</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="EEurope.nl@SD" site_id="E%21+Entertainment">E! Entertainment</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="FilmBox.nl@CzechRepublic" site_id="Filmbox">Filmbox</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="FilmPlus.cz@SD" site_id="Film%2B">Film+</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="FokusTV.pl@SD" site_id="Fokus+TV">Fokus TV</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="HBO2CentralEurope.hu@HD" site_id="HBO2">HBO2</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="HBO3CentralEurope.hu@HD" site_id="HBO3">HBO3</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="HRT3.hr@SD" site_id="HRT+3">HRT 3</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="History.cz@SD" site_id="History+Channel">History Channel</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="K2.ua@SD" site_id="K2+UA">K2 UA</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="KinoPolska.pl@SD" site_id="Kino+Polska">Kino Polska</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="KinoTV.pl@SD" site_id="Kino+TV">Kino TV</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="MTV00s.uk@SD" site_id="MTV00s">MTV00s</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Minimax.hu@SD" site_id="Minimax+%28hu%29">Minimax (hu)</channel>
+  <channel site="m.tv.sms.cz" lang="en" xmltv_id="MyZenTV.fr@SD" site_id="myZen">myZen</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="NationalGeographicWild.cz@SD" site_id="National+Geographic+Wild">National Geographic Wild</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Nickelodeon.cz@SD" site_id="Nickelodeon">Nickelodeon</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="NovaAction.cz@SD" site_id="Nova+Action">Nova Action</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="NovaFun.cz@SD" site_id="Nova+Fun">Nova Fun</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="NovelaTV.pl@SD" site_id="Novela+tv">Novela tv</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="NutaTV.pl@SD" site_id="Nuta.TV">Nuta.TV</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="PoloTV.pl@SD" site_id="Polo+TV">Polo TV</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="PolsatSportExtra.pl@SD" site_id="Polsat+Sport+Extra">Polsat Sport Extra</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Prima.cz@SD" site_id="Prima">Prima</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="PrimaCool.cz@SD" site_id="Prima+Cool">Prima Cool</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Puls2.pl@SD" site_id="Puls+2">Puls 2</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="RTL.hr@SD" site_id="RTL+%28hr%29">RTL (hr)</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="RTL2.hr@SD" site_id="RTL+2+%28hr%29">RTL 2 (hr)</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="RTL4.nl@SD" site_id="RTL+4">RTL 4</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="RTL5.nl@SD" site_id="RTL+5">RTL 5</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="RTLKockica.hr@SD" site_id="RTL+Kockica+%28hr%29">RTL Kockica (hr)</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Rebel.cz@SD" site_id="Rebel">Rebel</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="RedCarpetTV.pl@SD" site_id="Red+Carpet">Red Carpet</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="RetroMusicTV.cz@SD" site_id="Retro+Music">Retro Music</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Sport1.cz@SD" site_id="Sport1">Sport1</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Sport2.cz@SD" site_id="Sport2">Sport2</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="StopklatkaTV.pl@SD" site_id="Stopklatka+TV">Stopklatka TV</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TTV.pl@SD" site_id="TTV">TTV</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TV4.pl@SD" site_id="TV4">TV4</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TV6.pl@SD" site_id="TV6">TV6</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVN7.pl@SD" site_id="TVN7">TVN7</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVNTurbo.pl@SD" site_id="TVN+Turbo">TVN Turbo</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVNova.cz@SD" site_id="Nova">Nova</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVP1.pl@SD" site_id="TVP1">TVP1</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVP2.pl@SD" site_id="TVP2">TVP2</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVPaprika.cz@SD" site_id="Paprika">Paprika</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVRepublika.pl@SD" site_id="Telewizja+Republika">Telewizja Republika</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVS.pl@SD" site_id="TVS">TVS</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="LollyKids.m" site_id="LollyKids">LollyKids</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="SpilerTV.m" site_id="Spiler+TV">Spiler TV</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Superstacja.m" site_id="Superstacja">Superstacja</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="VintageTV.m" site_id="Vintage+TV">Vintage TV</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Viasat2.hu@SD" site_id="Sony+Max">Sony Max</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="ViasatFilm.hu@SD" site_id="Sony+Movie">Sony Movie</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="ViasatHistory.cz@SD" site_id="Viasat+History">Viasat History</channel>
+  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="ZoomTV.pl@SD" site_id="Zoom+TV">Zoom TV</channel>
+  </channels>

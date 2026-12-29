@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="telenet.tv" lang="nl" xmltv_id="PlaySports1.be@SD" site_id="primesporthd">Play Sports HD1</channel>
+  <channel site="telenet.tv" lang="nl" xmltv_id="PlaySports2.be@SD" site_id="sportinghd2">Play Sports HD2</channel>
+  <channel site="telenet.tv" lang="nl" xmltv_id="PlaySports3.be@SD" site_id="sporting3">Play Sports HD3</channel>
+  </channels>

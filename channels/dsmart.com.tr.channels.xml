@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="dsmart.com.tr" lang="tr" xmltv_id="DiziSmartPremium.tr@SD" site_id="58d29bb0eefad3db9c60625a">Dizi Smart Premium</channel>
+  <channel site="dsmart.com.tr" lang="tr" xmltv_id="MovieSmartClassic.tr@SD" site_id="58d29bb0eefad3db9c60629a">MovieSmart Classic</channel>
+  <channel site="dsmart.com.tr" lang="tr" xmltv_id="MovieSmartTurk.tr@SD" site_id="58d29bb0eefad3db9c606299">MovieSmart Türk</channel>
+  <channel site="dsmart.com.tr" lang="tr" xmltv_id="TRT4K.tr@SD" site_id="59dcbee1cfef0b4d80a49650">TRT 4K</channel>
+  <channel site="dsmart.com.tr" lang="tr" xmltv_id="TRTWorld.dsmart" site_id="58d29bb0eefad3db9c6062cc">TRT World</channel>
+  </channels>
