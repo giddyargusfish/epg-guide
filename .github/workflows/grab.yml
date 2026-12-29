@@ -61,6 +61,7 @@ jobs:
           merge-multiple: true
       - name: merge
         run: |
+          python3 scripts/irib.py parts/zz-irib.xml channels/irib-map.json
           python3 scripts/merge.py parts guide.xml channels/names.json
           gzip -9 -k guide.xml
           ls -la guide.xml guide.xml.gz
