@@ -66,6 +66,19 @@ jobs:
           python3 scripts/merge.py parts guide.xml channels/names.json
           gzip -9 -k guide.xml
           ls -la guide.xml guide.xml.gz
+      # If every grab job failed (or the artifacts went missing), merge.py
+      # still writes a well-formed 0-channel guide.xml, and the step below
+      # would clobber the latest release that players poll all day.
+      # Fail loudly here instead and keep yesterday's release.
+      - name: refuse to publish an empty guide
+        run: |
+          ch=$(grep -c '<channel ' guide.xml || true)
+          pr=$(grep -c '<programme ' guide.xml || true)
+          echo "merged guide: $ch channels, $pr programmes"
+          if [ "$ch" -eq 0 ] || [ "$pr" -eq 0 ]; then
+            echo "::error::Merged guide is empty ($ch channels, $pr programmes); keeping yesterday's release."
+            exit 1
+          fi
       - name: publish release
         env:
           GH_TOKEN: ${{ github.token }}
