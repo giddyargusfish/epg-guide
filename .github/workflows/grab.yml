@@ -2,7 +2,8 @@ name: grab
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 21 * * *'
+    # Off the top of the hour: GitHub delays or drops scheduled runs at :00 under load.
+    - cron: '23 21 * * *'
 permissions:
   contents: write
 concurrency:
