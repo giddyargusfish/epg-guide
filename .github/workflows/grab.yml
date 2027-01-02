@@ -1,6 +1,11 @@
 name: grab
 on:
   workflow_dispatch:
+    inputs:
+      site:
+        description: "Re-grab one site only (e.g. tvpassport.com); empty = all"
+        required: false
+        default: ""
   schedule:
     # Off the top of the hour: GitHub delays or drops scheduled runs at :00 under load.
     - cron: '23 21 * * *'
@@ -17,10 +22,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: list
+        env:
+          ONLY: ${{ inputs.site }}
         run: |
           python3 -c "
           import os,json
           s=sorted(f[:-len('.channels.xml')] for f in os.listdir('channels') if f.endswith('.channels.xml'))
+          only=os.environ.get('ONLY','').strip()
+          if only:
+              if only not in s: raise SystemExit('unknown site: '+only)
+              s=[only]
           open(os.environ['GITHUB_OUTPUT'],'a').write('sites='+json.dumps(s)+'\n')
           "
 
@@ -42,6 +53,22 @@ jobs:
           cd upstream
           npm install --no-audit --no-fund > /dev/null
           timeout 310m npm run grab --- --channels=../channels/${{ matrix.site }}.channels.xml --days=3 --maxConnections=5 --timeout=15000 --output=../out/${{ matrix.site }}.xml || true
+      # grep exits 1 when the site gave no programmes (or no file at all).
+      - name: note a failed site
+        if: always()
+        env:
+          SITE: ${{ matrix.site }}
+        run: |
+          if ! grep -qs '<programme ' "out/$SITE.xml"; then
+            mkdir -p failed && echo "$SITE" > "failed/$SITE.txt"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: failed-${{ matrix.site }}
+          path: failed/*.txt
+          if-no-files-found: ignore
+          retention-days: 2
       - uses: actions/upload-artifact@v4
         with:
           name: guide-${{ matrix.site }}
@@ -60,10 +87,24 @@ jobs:
           pattern: guide-*
           path: parts
           merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: failed-*
+          path: failed
+          merge-multiple: true
+      # A single-site run keeps every other site from the current release.
+      # If that file can't be fetched, stop instead of publishing one site.
+      - name: fetch the current guide (single-site run)
+        if: inputs.site != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download latest --pattern guide.xml.gz --dir previous
+          gunzip previous/guide.xml.gz
       - name: merge
         run: |
           python3 scripts/irib.py parts/zz-irib.xml channels/irib-map.json
-          python3 scripts/merge.py parts guide.xml channels/names.json
+          python3 scripts/merge.py parts guide.xml channels/names.json ${{ inputs.site != '' && 'previous/guide.xml' || '' }}
           gzip -9 -k guide.xml
           ls -la guide.xml guide.xml.gz
       # If every grab job failed (or the artifacts went missing), merge.py
@@ -79,10 +120,15 @@ jobs:
             echo "::error::Merged guide is empty ($ch channels, $pr programmes); keeping yesterday's release."
             exit 1
           fi
+      - name: list failed sites
+        run: |
+          list=$(cat failed/*.txt 2>/dev/null | sort | paste -sd, - | sed 's/,/, /g' || true)
+          echo "FAILED_SITES=${list:-none}" >> "$GITHUB_ENV"
+          echo "### Failed sites: ${list:-none}" >> "$GITHUB_STEP_SUMMARY"
       - name: publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view latest >/dev/null 2>&1 || gh release create latest --title "Latest guide" --notes "Refreshed daily from iptv-org/epg."
           gh release upload latest guide.xml.gz guide.xml --clobber
-          gh release edit latest --notes "Refreshed $(date -u '+%Y-%m-%d %H:%M UTC') from iptv-org/epg. $(grep -c '<channel ' guide.xml) channels."
+          gh release edit latest --notes "Refreshed $(date -u '+%Y-%m-%d %H:%M UTC') from iptv-org/epg. $(grep -c '<channel ' guide.xml) channels. Failed sites: $FAILED_SITES."
